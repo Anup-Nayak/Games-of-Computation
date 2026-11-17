@@ -12,6 +12,9 @@ The subset machine accepts exactly the strings the NFA accepts.
 `NFA.toDFA_start : M.toDFA.start = {M.start}`. A set is accepting when it
 contains an accepting state, so membership in `M.toDFA.accept` can be taken apart
 with `obtain` like any `∃`.
+
+`Set.mem_singleton_iff : p ∈ {q} ↔ p = q` turns membership in a one-element set
+into an equation.
 "
 
 /-- `M.toDFA.accepts = M.accepts` -/
@@ -41,6 +44,6 @@ Statement NFA.toDFA_accepts {α σ : Type} (M : NFA α σ) : M.toDFA.accepts = M
     `exact ⟨{f}, ⟨{M}.start, rfl, {hpath}⟩, {hf}⟩`"
     exact ⟨f, ⟨M.start, rfl, hpath⟩, hf⟩
 
-NewTheorem Automata.NFA.toDFA_start
+NewTheorem Automata.NFA.toDFA_start Set.mem_singleton_iff
 
 end Automata

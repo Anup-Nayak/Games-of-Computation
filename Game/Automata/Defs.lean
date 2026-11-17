@@ -1,4 +1,5 @@
 import Mathlib.Data.Set.Basic
+import Game.Automata.Notation
 import Mathlib.Data.List.Count
 import Mathlib.Data.Finite.Defs
 import Mathlib.Data.Finite.Prod
@@ -15,6 +16,67 @@ abbrev Lang (α : Type) := Set (List α)
 def Lang.concat {α : Type} (L M : Lang α) : Lang α :=
   {w | ∃ u ∈ L, ∃ v ∈ M, w = u ++ v}
 
+/-! ### Strings -/
+
+/-- `x ≼ y`: `x` is a prefix of `y`, i.e. `y = x ++ z` for some string `z`. -/
+def Str.IsPrefix {α : Type} (x y : List α) : Prop := ∃ z, y = x ++ z
+
+@[inherit_doc] infix:50 " ≼ " => Str.IsPrefix
+
+/-! ### Operations on languages -/
+
+namespace Lang
+variable {α : Type}
+
+/-- Concatenation of languages, written `A * B`. -/
+instance : Mul (Lang α) := ⟨Lang.concat⟩
+
+/-- Powers of a language: `A ^ 0 = {ε}`, `A ^ (n + 1) = A ^ n * A`. -/
+def pow (A : Lang α) : ℕ → Lang α
+  | 0 => {ε}
+  | n + 1 => pow A n * A
+
+instance : Pow (Lang α) ℕ := ⟨Lang.pow⟩
+
+/-- The Kleene star `A∗ = ⋃ n, A ^ n`. -/
+def star (A : Lang α) : Lang α := ⋃ n : ℕ, A ^ n
+
+@[inherit_doc] postfix:max "∗" => Lang.star
+
+theorem mem_mul (A B : Lang α) (w : List α) :
+    w ∈ A * B ↔ ∃ u ∈ A, ∃ v ∈ B, w = u ++ v := Iff.rfl
+theorem pow_zero (A : Lang α) : A ^ 0 = {ε} := rfl
+theorem pow_succ (A : Lang α) (n : ℕ) : A ^ (n + 1) = A ^ n * A := rfl
+theorem mem_star (A : Lang α) (w : List α) : w ∈ A∗ ↔ ∃ n : ℕ, w ∈ A ^ n := Set.mem_iUnion
+
+/-- The reverse of a language, written `Aᴿ`: the reverses of its strings. -/
+def rev (A : Lang α) : Lang α := {w | wᴿ ∈ A}
+
+theorem mem_rev (A : Lang α) (w : List α) : w ∈ Lang.rev A ↔ wᴿ ∈ A := Iff.rfl
+
+/-- Concatenation of languages is associative (from associativity of strings). -/
+theorem mul_assoc (A B C : Lang α) : A * B * C = A * (B * C) := by
+  ext w
+  simp only [mem_mul]
+  constructor
+  · rintro ⟨_, ⟨u, hu, v, hv, rfl⟩, t, ht, rfl⟩
+    exact ⟨u, hu, v ++ t, ⟨v, hv, t, ht, rfl⟩, List.append_assoc u v t⟩
+  · rintro ⟨u, hu, _, ⟨v, hv, t, ht, rfl⟩, rfl⟩
+    exact ⟨u ++ v, ⟨u, hu, v, hv, rfl⟩, t, ht, (List.append_assoc u v t).symm⟩
+
+/-- `{ε}` is a unit for concatenation. -/
+theorem mul_eps (A : Lang α) : A * {ε} = A := by
+  ext w
+  simp only [mem_mul, Set.mem_singleton_iff]
+  constructor
+  · rintro ⟨u, hu, _, rfl, rfl⟩
+    simpa using hu
+  · intro h
+    exact ⟨w, h, [], rfl, (List.append_nil w).symm⟩
+
+end Lang
+
+@[inherit_doc Lang.rev] postfix:max "ᴿ" => Lang.rev
 /-! ## Deterministic finite automata -/
 
 structure DFA (α σ : Type) where

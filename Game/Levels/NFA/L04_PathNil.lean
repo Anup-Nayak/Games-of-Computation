@@ -15,8 +15,7 @@ a path, any path must come from one of them.
 rules could have produced `h`. For a path reading `[]`, only `nil` fits, and
 `nil` forces the two ends to be equal.
 
-This holds for *every* NFA. In the next levels you'll prove a few general facts
-like this one and use them for the rest of the game.
+This holds for *every* NFA.
 "
 
 /-- `M.Path p [] r ↔ p = r` -/

@@ -21,10 +21,10 @@ DefinitionDoc Automata.AB.b as "AB.b"
 DefinitionDoc Automata.Lang as "Lang"
 
 /--
-`L.concat M` contains every string that splits as a string of `L` followed by a
-string of `M`:
+`A * B` (also written `A.concat B`) contains every string that splits as a
+string of `A` followed by a string of `B`:
 
-`w ∈ L.concat M ↔ ∃ u ∈ L, ∃ v ∈ M, w = u ++ v`
+`w ∈ A * B ↔ ∃ u ∈ A, ∃ v ∈ B, w = u ++ v`
 -/
 DefinitionDoc Automata.Lang.concat as "Lang.concat"
 
@@ -154,3 +154,27 @@ DefinitionDoc List.count as "List.count"
 
 /-- `Set σ` is the type of sets of elements of `σ`. If `σ` is finite, so is `Set σ`. -/
 DefinitionDoc Set as "Set"
+
+/-- `x ≼ y`: `x` is a prefix of `y`, that is, `y = x ++ z` for some string `z`. -/
+DefinitionDoc Automata.Str.IsPrefix as "≼ (prefix)"
+
+/-- `A ^ n`: `A ^ 0 = {ε}` and `A ^ (n + 1) = A ^ n * A`. -/
+DefinitionDoc Automata.Lang.pow as "A ^ n"
+
+/-- The Kleene star `A∗ = ⋃ n, A ^ n`: all concatenations of finitely many strings of `A`. -/
+DefinitionDoc Automata.Lang.star as "A∗"
+
+/-- `|x|` is the length of the string `x`. -/
+DefinitionDoc List.length as "|x| (length)"
+
+/-- `xᴿ` is the reverse of `x`: `εᴿ = ε` and `(a :: x)ᴿ = xᴿ ++ ⟪a⟫`. -/
+DefinitionDoc List.reverse as "xᴿ (reverse)"
+
+/-- `Or.inl h : A ∨ B` from `h : A`. -/
+DefinitionDoc Or.inl as "Or.inl"
+
+/-- `Or.inr h : A ∨ B` from `h : B`. -/
+DefinitionDoc Or.inr as "Or.inr"
+
+/-- `Aᴿ`, the reverse of a language: `w ∈ Aᴿ ↔ wᴿ ∈ A`. -/
+DefinitionDoc Automata.Lang.rev as "Aᴿ (reverse)"

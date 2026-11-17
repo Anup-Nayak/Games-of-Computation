@@ -1,7 +1,7 @@
-import Game.Levels.DFA.L08_Omega
+import Game.Levels.DFA.L09_ABCorrect
 
 World "DFA"
-Level 9
+Level 10
 Title "If-then-else"
 
 namespace Automata
@@ -16,6 +16,11 @@ Then `if_pos h` and `if_neg h` rewrite the `if` away:
 
 * `if_pos : c → (if c then x else y) = x`
 * `if_neg : ¬ c → (if c then x else y) = y`
+
+The two conditions here are about remainders. `omega` proves goals built from
+`+`, `-`, numbers, `%` by a constant, comparisons and `=`/`≠` over the natural
+numbers, using your assumptions. Here it shows, for example, that if
+`n % 2 = 0` then `(n + 1) % 2 ≠ 0`.
 
 This level is the key step for the next one.
 "
@@ -38,11 +43,7 @@ Statement ite_flip_succ (n : ℕ) (q : Parity) :
     Hint (hidden := true) "You proved `Parity.flip_flip` earlier."
     rw [Parity.flip_flip]
 
-Conclusion "
-`rw` closes the goal by itself when both sides become identical.
-"
-
-NewTactic by_cases
+NewTactic by_cases omega
 NewTheorem if_pos if_neg
 
 end Automata

@@ -1,7 +1,7 @@
-import Game.Levels.DFA.L10_Parity
+import Game.Levels.DFA.L11_Parity
 
 World "DFA"
-Level 11
+Level 12
 Title "The language of parityA"
 
 namespace Automata
@@ -63,8 +63,7 @@ Statement parityA_accepts : parityA.accepts = {w | w.count .a % 2 = 0} := by
       exact h h'
 
 Conclusion "
-**World complete.** You proved that a machine recognises a language: the core
-skill of this game. The recipe was:
+**World complete.** To prove that a machine recognises a language:
 
 1. describe the run from **every** state (induction, `generalizing`);
 2. read off acceptance from the start state.

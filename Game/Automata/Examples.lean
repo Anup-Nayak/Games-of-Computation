@@ -4,10 +4,6 @@ import Mathlib.Tactic.DeriveFintype
 
 namespace Automata
 
-/-- The two-letter alphabet `{a, b}`. -/
-inductive AB | a | b
-  deriving DecidableEq, Repr, Fintype
-
 /-- States of the parity machine. -/
 inductive Parity | even | odd
   deriving DecidableEq, Repr, Fintype
@@ -51,6 +47,31 @@ def containsAB : NFA AB ABState where
   step p x := {q | abMove p x q = true}
   start := .s0
   accept := {.s2}
+
+/-- States of `abDFA`. -/
+inductive ABDState | start | sawA | sawAB | dead
+  deriving DecidableEq, Repr, Fintype
+
+/-- A DFA for the language `{a, ab}`. Every wrong symbol leads to the state `dead`,
+which it never leaves. -/
+def abDFA : DFA AB ABDState where
+  step q x := match q, x with
+    | .start, .a => .sawA
+    | .sawA, .b => .sawAB
+    | _, _ => .dead
+  start  := .start
+  accept := {.sawA, .sawAB}
+
+@[step_simp] theorem abDFA_start : abDFA.start = .start := rfl
+@[step_simp] theorem abDFA_step_start_a : abDFA.step .start .a = .sawA := rfl
+@[step_simp] theorem abDFA_step_start_b : abDFA.step .start .b = .dead := rfl
+@[step_simp] theorem abDFA_step_sawA_a : abDFA.step .sawA .a = .dead := rfl
+@[step_simp] theorem abDFA_step_sawA_b : abDFA.step .sawA .b = .sawAB := rfl
+@[step_simp] theorem abDFA_step_sawAB (x : AB) : abDFA.step .sawAB x = .dead := rfl
+@[step_simp] theorem abDFA_step_dead (x : AB) : abDFA.step .dead x = .dead := rfl
+
+instance : DecidablePred (· ∈ abDFA.accept) :=
+  fun q => inferInstanceAs (Decidable (q = .sawA ∨ q = .sawAB))
 
 /-- The language `{aⁿbⁿ | n ∈ ℕ}`: some `a`s followed by the same number of `b`s. -/
 def anbn : Lang AB := {w | ∃ n, w = List.replicate n .a ++ List.replicate n .b}

@@ -29,8 +29,4 @@ Statement same_state_indist {α σ : Type} (M : DFA α σ) {u v : List α}
   `rw [DFA.mem_accepts, DFA.mem_accepts, DFA.evalFrom_append, DFA.evalFrom_append, {h}]`."
   rw [DFA.mem_accepts, DFA.mem_accepts, DFA.evalFrom_append, DFA.evalFrom_append, h]
 
-Conclusion "
-After the last rewrite both sides were identical, so `rw` finished the proof by itself.
-"
-
 end Automata

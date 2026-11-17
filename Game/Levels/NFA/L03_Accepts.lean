@@ -48,7 +48,6 @@ A wrong guess doesn't make the machine reject the string. It just means that
 path fails. The string is accepted as soon as *one* path works.
 "
 
-NewTactic use
 NewTheorem Automata.NFA.mem_accepts
 
 end Automata

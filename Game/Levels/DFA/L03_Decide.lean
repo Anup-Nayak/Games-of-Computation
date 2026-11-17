@@ -2,7 +2,7 @@ import Game.Levels.DFA.L02_Accepts
 
 World "DFA"
 Level 3
-Title "Let Lean check"
+Title "Deciding acceptance"
 
 namespace Automata
 
@@ -20,8 +20,8 @@ Statement : [AB.a, .b, .b, .a, .b] ∈ parityA.accepts ∧ [AB.b, .a] ∉ parity
   decide
 
 Conclusion "
-`decide` checked both strings by running the machine. Note that `∉` is
-*not in*: `w ∉ L` means `¬ (w ∈ L)`.
+`decide` checked both strings by running the machine. `∉` means *not in*:
+`w ∉ L` is `¬ (w ∈ L)`.
 "
 
 NewTactic decide

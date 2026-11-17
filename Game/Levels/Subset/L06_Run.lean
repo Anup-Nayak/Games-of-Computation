@@ -17,8 +17,9 @@ starting set `S`, and why you need `generalizing S`.
 Proving a *stronger* statement can make the induction *easier*: the hypothesis
 you get is stronger too.
 
-(Here, use `rw [DFA.evalFrom_cons]` rather than `step`. `step` would also
-expand the next set into its definition, which the next rewrite doesn't want.)
+Use `rw [DFA.evalFrom_cons]` here rather than `step`: `step` would also expand
+the next set into its definition, and then the induction hypothesis no longer
+matches.
 "
 
 /-- `M.toDFA.evalFrom S w = {r | ∃ p ∈ S, M.Path p w r}` -/

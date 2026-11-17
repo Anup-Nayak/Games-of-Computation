@@ -1,7 +1,7 @@
-import Game.Levels.DFA.L09_IfThenElse
+import Game.Levels.DFA.L10_IfThenElse
 
 World "DFA"
-Level 10
+Level 11
 Title "Where the machine ends up"
 
 namespace Automata

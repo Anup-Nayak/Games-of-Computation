@@ -13,7 +13,7 @@ To tell the strings `aⁱbʲ` apart, count their letters. Three facts about `cou
 * `List.count_replicate_self : (List.replicate n a).count a = n`
 * `List.count_replicate : (List.replicate n b).count a = if b == a then n else 0`
 
-(`b == a` asks whether the symbols are equal; Lean can compute the answer.)
+Here `b == a` asks whether the two symbols are equal, which Lean can compute.
 "
 
 /-- `(List.replicate i AB.a ++ List.replicate j AB.b).count .a = i` -/

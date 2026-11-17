@@ -1,4 +1,4 @@
-import Game.Levels.NFA.L06_DeadEnd
+import Game.Levels.NFA.L06_Rejecting
 
 World "NFA"
 Level 7

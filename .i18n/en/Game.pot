@@ -1,22 +1,29 @@
 msgid ""
 msgstr "Project-Id-Version: Game v4.23.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-03\n"
+"POT-Creation-Date: 2026-11-17\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: en\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit"
 
-#. §0: `rfl`
-#: Game.Levels.Strings.L01_Append
-msgid "§0 (short for *reflexivity*) is the simplest proof there is: both sides are\n"
-"literally equal once Lean computes them."
-msgstr ""
-
 #. §0: `step`
 #: Game.Levels.DFA.L01_Run
 msgid "Use §0 to read the first symbol."
+msgstr ""
+
+#. §0: `«{u}»ᴿ ∈ Aᴿ`
+#: Game.Levels.Basics.L07_Reverse
+msgid "The same for §0."
+msgstr ""
+
+#: Game.Levels.Basics.L08_Powers
+msgid "The law of exponents for languages."
+msgstr ""
+
+#: Game.Levels.Basics.L01_Warmup
+msgid "Strings"
 msgstr ""
 
 #. §0: `rw [NFA.path_cons_iff, DFA.evalFrom_cons]`
@@ -29,14 +36,6 @@ msgstr ""
 
 #: Game.Levels.NFA.L05_PathCons
 msgid "Taking a path apart: one move"
-msgstr ""
-
-#. §0: `«{hq}»`
-#. §1: `false = true`
-#. §2: `cases «{hq}»`
-#: Game.Levels.NFA.L06_DeadEnd
-msgid "§0 is a false concrete fact: the move table says §1.\n"
-"§2 sees that no proof of it can exist and closes the goal."
 msgstr ""
 
 #. §0: `xⁱ`
@@ -61,6 +60,14 @@ msgid "A DFA's only memory is its current state. So if two strings §0 and §1 l
 "§5."
 msgstr ""
 
+#: Game.Levels.DFA.L09_ABCorrect
+msgid "Proving a DFA correct"
+msgstr ""
+
+#: Game.Levels.Subset.L06_Run
+msgid "This is the second step you proved."
+msgstr ""
+
 #. §0: `«{h}»`
 #. §1: `cases «{h}»`
 #. §2: `nil`
@@ -70,10 +77,6 @@ msgstr ""
 #: Game.Levels.NFA.L04_PathNil
 msgid "Take the path §0 apart with §1. Only §2 reads §3,\n"
 "and it forces §4 and §5 to be the same state."
-msgstr ""
-
-#: Game.Levels.Subset.L06_Run
-msgid "This is the second step you proved."
 msgstr ""
 
 #. §0: `a`
@@ -96,27 +99,18 @@ msgid "**Final level of the game.** The strings with as many §0s as §1s are no
 "the rest."
 msgstr ""
 
-#. §0: `«{q}»`
-#: Game.Levels.DFA.L06_OnlyB
-msgid "With no symbols at all, the machine stays in §0. This is true by computation."
-msgstr ""
-
 #. §0: `rw [NFA.path_nil_iff] at «{hpath}»`
 #: Game.Levels.Subset.L04_Nil
 msgid "A path reading nothing doesn't move: §0."
 msgstr ""
 
-#: Game.Levels.Strings.L09_ConcatUnion
-msgid "**World complete.** You can now reason about strings and languages: membership,\n"
-"union, intersection, equality and concatenation.\n"
-"\n"
-"Next: machines that *recognise* languages."
+#. §0: `«{q}»`
+#: Game.Levels.DFA.L06_OnlyB
+msgid "With no symbols at all, the machine stays in §0. This is true by computation."
 msgstr ""
 
-#. §0: `L ∪ M`
-#. §1: `M ∪ L`
-#: Game.Levels.Strings.L07_Ext
-msgid "§0 and §1 are the same language."
+#: Game.Levels.Basics.L07_Reverse
+msgid "Reversing a concatenation"
 msgstr ""
 
 #. §0: `«{f}»`
@@ -145,6 +139,12 @@ msgid "A deterministic finite automaton over alphabet §0 with states §1:\n"
 "* §6: the set of accepting states"
 msgstr ""
 
+#. §0: `h'`
+#. §1: `exact «{ih}» h'`
+#: Game.Levels.Basics.L03_Cancel
+msgid "The induction hypothesis turns §0 into the goal: §1."
+msgstr ""
+
 #. §0: `NFA.path_append`
 #. §1: `NFA.path_append h₁ h₂`
 #: Game.Levels.NFA.L09_Glue
@@ -166,6 +166,23 @@ msgstr ""
 msgid "§0 proves arithmetic facts about natural numbers and integers: §1, §2,\n"
 "numerals, multiplication by constants, §3 and §4 by constants, §5, §6, §7, §8.\n"
 "It uses the arithmetic assumptions in your context."
+msgstr ""
+
+#. §0: `«{y}»`
+#. §1: `rcases «{y}» with _ | ⟨b, y⟩`
+#: Game.Levels.Basics.L05_PrefixTotal
+#: Game.Levels.DFA.L09_ABCorrect
+msgid "Is §0 empty? §1."
+msgstr ""
+
+#. §0: `«{z}»`
+#. §1: `«{hs}»`
+#. §2: `«{ht}»`
+#. §3: `rw [«{hs}», List.cons_append, List.cons_append, List.cons.injEq] at «{ht}»`
+#: Game.Levels.Basics.L05_PrefixTotal
+msgid "Both describe §0. Substitute §1 into §2, bring the first symbols\n"
+"to the front, and compare:\n"
+"§3."
 msgstr ""
 
 #. §0: `{a, b}`
@@ -241,18 +258,17 @@ msgstr ""
 msgid "Reading off the exponents"
 msgstr ""
 
-#. §0: `«{h}»`
-#. §1: `obtain _ | ⟨hq, hp⟩ := «{h}»`
-#: Game.Levels.NFA.L05_PathCons
-#: Game.Levels.Subset.L03_NotS2
-#: Game.Levels.Subset.L05_OneSymbol
-msgid "Take §0 apart: §1."
-msgstr ""
-
 #. §0: `S`
 #. §1: `x`
 #: Game.Levels.Subset.L05_OneSymbol
 msgid "Paths from the next set = paths from §0 that start with §1."
+msgstr ""
+
+#. §0: `«{h}»`
+#. §1: `obtain _ | ⟨hq, hp⟩ := «{h}»`
+#: Game.Levels.NFA.L05_PathCons
+#: Game.Levels.Subset.L05_OneSymbol
+msgid "Take §0 apart: §1."
 msgstr ""
 
 #. §0: `NFA.Path.nil q : M.Path q [] q`
@@ -272,17 +288,35 @@ msgstr ""
 msgid "Nothing is left to read. One last §0 finishes the run."
 msgstr ""
 
+#. §0: `a`
+#. §1: `List.cons_append`
+#. §2: `rw [List.cons_append, List.cons_append, List.cons_append]`
+#. §3: `«{ih}»`
+#: Game.Levels.Basics.L02_Assoc
+msgid "Move the §0 to the front on both sides with §1. It\n"
+"occurs three times: §2.\n"
+"Then the induction hypothesis §3 matches."
+msgstr ""
+
 #: Game.Levels.NonRegular.L01_Indist
 msgid "A DFA forgets"
 msgstr ""
 
-#. §0: `«{h}»`
-#. §1: `{u | u.length = 2}`
-#. §2: `exact «{h}»`
-#: Game.Levels.Strings.L02_Membership
-msgid "Look at the assumption §0. It says exactly what the goal asks for,\n"
-"because being in §1 just means having length 2.\n"
-"Use §2."
+#. §0: `f ∉ A`
+#. §1: `f ∈ A → False`
+#. §2: `intro`
+#. §3: `¬ P`
+#. §4: `P`
+#: Game.Levels.NFA.L06_Rejecting
+msgid "An NFA accepts a string when *some* path ends in an accepting state. So when\n"
+"does it **reject** a string?\n"
+"\n"
+"Exactly when *every* path from the start state, reading that string, ends in a\n"
+"state that is not accepting. One bad path is not enough to reject. All of them\n"
+"must fail.\n"
+"\n"
+"Prove this for every NFA. Remember that §0 means §1, so you\n"
+"can §2 it, and a proof of §3 can be applied to a proof of §4."
 msgstr ""
 
 #. §0: `s0`
@@ -299,11 +333,6 @@ msgid "Unfold everything: the complement, both acceptances, the start state,\n"
 "§0"
 msgstr ""
 
-#. §0: `rw`
-#: Game.Levels.NonRegular.L01_Indist
-msgid "After the last rewrite both sides were identical, so §0 finished the proof by itself."
-msgstr ""
-
 #. §0: `parityA`
 #. §1: `a`
 #. §2: `ext`
@@ -317,7 +346,7 @@ msgstr ""
 #. §10: `False`
 #. §11: `exfalso`
 #. §12: `False`
-#: Game.Levels.DFA.L11_Language
+#: Game.Levels.DFA.L12_Language
 msgid "**Final level of this world.**\n"
 "\n"
 "§0 accepts exactly the strings with an even number of §1s.\n"
@@ -342,26 +371,6 @@ msgstr ""
 msgid "Reading nothing, the subset machine's set is what's reachable by reading nothing."
 msgstr ""
 
-#. §0: `«{h₂}»`
-#. §1: `«{h₁}»`
-#. §2: `«{h₁}»`
-#. §3: `False`
-#. §4: `¬ P`
-#. §5: `exact «{h₂}» «{h₁}»`
-#: Game.Levels.DFA.L04_Counterexample
-msgid "§0 says *not* §1, that is, §2 leads to §3. A proof of\n"
-"§4 works like a function: §5."
-msgstr ""
-
-#: Game.Levels.Strings
-msgid "Before building machines, we need what they read and what they recognise:\n"
-"**strings** and **languages**.\n"
-"\n"
-"This world also teaches you the basics of proving things in Lean. Every level is\n"
-"a statement; you prove it by typing *tactics*, one per line. The goal you still\n"
-"have to prove is always shown in the middle of the screen."
-msgstr ""
-
 #. §0: `r`
 #. §1: `M.toDFA.step S x`
 #. §2: `xs`
@@ -373,6 +382,17 @@ msgstr ""
 msgid "Second step. Reaching §0 from the *next* set §1 by reading §2\n"
 "is the same as reaching §3 from §4 by reading §5: a first move from\n"
 "some §6, then the rest of the path."
+msgstr ""
+
+#. §0: `«{h₂}»`
+#. §1: `«{h₁}»`
+#. §2: `«{h₁}»`
+#. §3: `False`
+#. §4: `¬ P`
+#. §5: `exact «{h₂}» «{h₁}»`
+#: Game.Levels.DFA.L04_Counterexample
+msgid "§0 says *not* §1, that is, §2 leads to §3. A proof of\n"
+"§4 works like a function: §5."
 msgstr ""
 
 #: Game.Levels.Closure
@@ -392,7 +412,7 @@ msgid "Being in §0 means *not* being in §1, by definition.\n"
 msgstr ""
 
 #. §0: `by_cases h : «{w}».count AB.a % 2 = 0`
-#: Game.Levels.DFA.L11_Language
+#: Game.Levels.DFA.L12_Language
 msgid "Everything depends on whether the count is even.\n"
 "§0."
 msgstr ""
@@ -405,16 +425,18 @@ msgid "Take the §0 apart with §1,\n"
 "then build the path with the §2 rule."
 msgstr ""
 
-#: Game.Levels.Subset.L07_Accepts
-msgid "The subset construction is correct."
+#. §0: `simp`
+#. §1: `⟪a⟫`
+#. §2: `⟪ab⟫`
+#. §3: `decide`
+#. §4: `dead`
+#: Game.Levels.DFA.L09_ABCorrect
+msgid "§0 shows the string can't be §1 or §2. Then §3\n"
+"checks that §4 is not accepting."
 msgstr ""
 
-#. §0: `«{hv}»`
-#. §1: `«{v}»`
-#. §2: `obtain hv | hv := «{hv}»`
-#: Game.Levels.Strings.L09_ConcatUnion
-msgid "§0 is an *or*. Which language §1 is in decides which side of\n"
-"the goal you prove. Split it with §2."
+#: Game.Levels.Subset.L07_Accepts
+msgid "The subset construction is correct."
 msgstr ""
 
 #. §0: `rfl`
@@ -438,14 +460,28 @@ msgstr ""
 msgid "The union of two regular languages is regular."
 msgstr ""
 
-#. §0: `«{w}» ∈ «{L}»`
-#: Game.Levels.Strings.L05_Inter
-msgid "First part: §0."
+#: Game.Levels.Basics.L04_PrefixTrans
+msgid "Prefixes"
+msgstr ""
+
+#. §0: `_`
+#: Game.Levels.Basics.L03_Cancel
+msgid "An §0 in a pattern discards that part."
 msgstr ""
 
 #. §0: `rw [← h]`
 #: Game.Levels.NFA.L11_DFAPath
 msgid "§0 rewrites right-to-left: it replaced the run by the path."
+msgstr ""
+
+#. §0: `generalizing`
+#: Game.Levels.DFA.L12_Language
+msgid "**World complete.** To prove that a machine recognises a language:\n"
+"\n"
+"1. describe the run from **every** state (induction, §0);\n"
+"2. read off acceptance from the start state.\n"
+"\n"
+"Next: machines that can guess."
 msgstr ""
 
 #: Game.Levels.Closure.L09_SymmDiff
@@ -481,26 +517,6 @@ msgstr ""
 msgid "Reading §0, §1 can get from §2 to §3."
 msgstr ""
 
-#. §0: `L ∪ M`
-#. §1: `L`
-#. §2: `M`
-#. §3: `L ⊆ M`
-#. §4: `L`
-#. §5: `M`
-#. §6: `L ⊆ M`
-#. §7: `w`
-#. §8: `w ∈ L`
-#. §9: `w ∈ M`
-#. §10: `intro w hw`
-#: Game.Levels.Strings.L04_Subset
-msgid "Languages can be combined like sets. §0 contains the strings in §1 *or* in §2.\n"
-"§3 means every string of §4 is also in §5.\n"
-"\n"
-"To prove §6, take an arbitrary string §7 together with the fact §8,\n"
-"and show §9. The tactic §10 does exactly this: it introduces\n"
-"the string and the assumption."
-msgstr ""
-
 #. §0: `s0`
 #. §1: `containsAB`
 #. §2: `ab`
@@ -512,7 +528,6 @@ msgstr ""
 msgid "Running the product = running both machines."
 msgstr ""
 
-#: Game.Levels.Strings.L04_Subset
 #: Game.Levels.Closure.L06_Union
 msgid "Union"
 msgstr ""
@@ -548,13 +563,25 @@ msgid "Read off the exponents with §0, and §1\n"
 "finds the contradiction with §2."
 msgstr ""
 
+#. §0: `rcases «{w}» with _ | ⟨y, w⟩`
+#: Game.Levels.DFA.L09_ABCorrect
+msgid "Is anything left? §0."
+msgstr ""
+
+#. §0: `Or.inl h : A ∨ B`
+#. §1: `h : A`
+#: Game.Doc.Definitions
+#: Game.Doc.Definitions
+msgid "§0 from §1."
+msgstr ""
+
 #. §0: `rw [if_neg «{h}»]`
-#: Game.Levels.DFA.L11_Language
+#: Game.Levels.DFA.L12_Language
 msgid "The count is odd, so the run ends in the flipped start state: §0."
 msgstr ""
 
 #. §0: `ext w`
-#: Game.Levels.DFA.L11_Language
+#: Game.Levels.DFA.L12_Language
 msgid "An equality of languages: start with §0."
 msgstr ""
 
@@ -580,6 +607,15 @@ msgstr ""
 msgid "§0 and §1. §2."
 msgstr ""
 
+#. §0: `«{x}»`
+#. §1: `«{y}»`
+#. §2: `«{x}» ++ «{s}»`
+#. §3: `obtain h | h := «{ih}» ⟨«{s}», rfl⟩ ⟨«{t}», «{hxy}»⟩`
+#: Game.Levels.Basics.L05_PrefixTotal
+msgid "The tails §0 and §1 are both prefixes of §2. Apply the\n"
+"induction hypothesis: §3."
+msgstr ""
+
 #. §0: `s0 → s0`
 #. §1: `«{x}»`
 #. §2: `cases «{x}»`
@@ -596,31 +632,71 @@ msgstr ""
 msgid "Read the §0 with §1, then finish the run with another §2."
 msgstr ""
 
-#. §0: `containsAB`
-#. §1: `ab`
-#. §2: `u ++ [a, b] ++ v`
-#. §3: `s0`
-#. §4: `u`
-#. §5: `ab`
-#. §6: `s0`
-#. §7: `s2`
-#. §8: `s2`
-#. §9: `v`
-#. §10: `containsAB_wait`
-#. §11: `containsAB_ab`
-#. §12: `containsAB_stay`
-#. §13: `NFA.path_append`
-#. §14: `u ++ [a, b] ++ v`
-#. §15: `(u ++ [a, b]) ++ v`
-#: Game.Levels.NFA.L10_ContainsAB
-msgid "**Boss level.** §0 accepts every string that contains §1.\n"
+#. §0: `A ^ 0 = {ε}`
+#. §1: `Lang.pow_zero`
+#. §2: `A ^ (n + 1) = A ^ n * A`
+#. §3: `Lang.pow_succ`
+#. §4: `A∗ = ⋃ n, A ^ n`
+#. §5: `w ∈ A∗`
+#. §6: `w ∈ A ^ n`
+#. §7: `n`
+#. §8: `Lang.mem_star`
+#. §9: `A ^ m * A ^ n = A ^ (m + n)`
+#. §10: `Lang.mul_eps : A * {ε} = A`
+#. §11: `Lang.mul_assoc : A * B * C = A * (B * C)`
+#: Game.Levels.Basics.L08_Powers
+msgid "**Powers** of a language concatenate it with itself:\n"
 "\n"
-"A path for §2: wait in §3 through §4, read §5 from §6 to\n"
-"§7, then stay in §8 through §9. You have proved each piece:\n"
-"§10, §11, §12. Glue them with\n"
-"§13.\n"
+"* §0, the theorem §1;\n"
+"* §2, the theorem §3.\n"
 "\n"
-"(§14 means §15.)"
+"The **Kleene star** collects all powers:\n"
+"\n"
+"§4\n"
+"\n"
+"so §5 exactly when §6 for some §7. This is §8.\n"
+"\n"
+"Prove the law of exponents, §9. Two facts from the\n"
+"library help:\n"
+"\n"
+"* §10\n"
+"* §11, which follows from associativity\n"
+"  of strings."
+msgstr ""
+
+#. §0: `α`
+#. §1: `Lang α`
+#. §2: `A ∪ B`
+#. §3: `A ∩ B`
+#. §4: `A ⊆ B`
+#. §5: `A`
+#. §6: `B`
+#. §7: `constructor`
+#. §8: `↔`
+#. §9: `∧`
+#. §10: `intro w hw`
+#. §11: `A ⊆ B`
+#. §12: `w`
+#. §13: `hw : w ∈ A`
+#. §14: `ext w`
+#. §15: `A = B`
+#. §16: `w ∈ A ↔ w ∈ B`
+#. §17: `h : A ⊆ B`
+#. §18: `hw : w ∈ A`
+#. §19: `h hw : w ∈ B`
+#: Game.Levels.Basics.L06_LangEq
+msgid "A **language** over §0 is a set of strings, §1. Languages are combined\n"
+"like sets: §2, §3, and §4 means every string of §5 is in §6.\n"
+"\n"
+"Two languages are equal exactly when each is contained in the other. This is how\n"
+"you'll prove most equalities of languages.\n"
+"\n"
+"Tools:\n"
+"\n"
+"* §7 splits an §8 or an §9 into its two parts;\n"
+"* §10 proves §11: take a string §12 with §13;\n"
+"* §14 turns §15 into §16;\n"
+"* if §17 and §18, then §19."
 msgstr ""
 
 #. §0: `obtain`
@@ -640,33 +716,26 @@ msgid "§0 takes an assumption apart:\n"
 "* §6 for §7, giving two cases."
 msgstr ""
 
-#. §0: `M₁.inter M₂`
-#. §1: ```
-#. def DFA.inter (M₁ : DFA α σ₁) (M₂ : DFA α σ₂) :=
-#.   M₁.prod M₂ {s | s.1 ∈ M₁.accept ∧ s.2 ∈ M₂.accept}
-#. ```
-#. §2: `s.1`
-#. §3: `s.2`
-#. §4: `s`
-#. §5: `unfold DFA.inter`
-#. §6: `M₁.inter M₂`
-#. §7: `prod`
-#. §8: `DFA.prod_start`
-#. §9: `(M₁.prod M₂ acc).start = (M₁.start, M₂.start)`
-#: Game.Levels.Closure.L05_Inter
-msgid "§0 is the product that accepts when **both** machines accept:\n"
-"\n"
-"§1\n"
-"\n"
-"(§2 and §3 are the two components of the pair §4.)\n"
-"\n"
-"§5 replaces §6 by its definition, so that theorems\n"
-"about §7 apply. You'll also want §8:\n"
-"§9."
+#: Game.Levels.DFA.L03_Decide
+msgid "Deciding acceptance"
+msgstr ""
+
+#. §0: `Aᴿ`
+#. §1: `w ∈ Aᴿ ↔ wᴿ ∈ A`
+#: Game.Doc.Definitions
+msgid "§0, the reverse of a language: §1."
 msgstr ""
 
 #: Game.Levels.DFA.L06_OnlyB
 msgid "Induction is how you prove things about strings of every length."
+msgstr ""
+
+#: Game.Levels.DFA.L08_DeadState
+msgid "The dead state"
+msgstr ""
+
+#: Game.Levels.Subset.L03_Monotone
+msgid "More states in, more states out"
 msgstr ""
 
 #. §0: `parityA`
@@ -675,7 +744,7 @@ msgstr ""
 #. §3: `intro h`
 #. §4: `False`
 #. §5: `have`
-#. §6: `have h₁ := h [AB.a]`
+#. §6: `have h₁ := h ⟪a⟫`
 #. §7: `h`
 #. §8: `a`
 #. §9: `have h₂ : P := by ...`
@@ -689,6 +758,16 @@ msgid "Someone claims that §0 accepts *every* string. Show that they are wrong.
 "The tactic §5 adds a new fact to your assumptions:\n"
 "§6 applies §7 to the string §8, and\n"
 "§9 proves §10 on the spot."
+msgstr ""
+
+#. §0: `rw [Lang.mem_star] at «{hu}» «{hv}» ⊢`
+#: Game.Levels.Basics.L09_StarStar
+msgid "Unfold the stars everywhere: §0."
+msgstr ""
+
+#. §0: `obtain ⟨f, hf, hpath⟩ := hw`
+#: Game.Levels.NFA.L06_Rejecting
+msgid "Take the accepting path apart: §0."
 msgstr ""
 
 #. §0: `containsAB`
@@ -742,15 +821,6 @@ msgid "An NFA accepting the strings that contain §0. It starts in §1 and accep
 "| §13 | §14 or §15 | §16 |"
 msgstr ""
 
-#. §0: `L ∩ M`
-#. §1: `L`
-#. §2: `M`
-#. §3: `constructor`
-#: Game.Levels.Strings.L05_Inter
-msgid "§0 contains the strings that are in §1 *and* in §2. To prove an *and*,\n"
-"prove both parts. The tactic §3 splits the goal into its two parts."
-msgstr ""
-
 #. §0: `L₁`
 #. §1: `L₂`
 #. §2: `(L₁ ∩ L₂ᶜ) ∪ (L₂ ∩ L₁ᶜ)`
@@ -769,65 +839,22 @@ msgid "**Final level of this world.** The strings in exactly one of §0, §1 for
 "§5: the outermost operation is §6, so start with §7."
 msgstr ""
 
-#. §0: `«{h}»`
-#. §1: `obtain ⟨u, hu, v, hv, hw⟩ := «{h}»`
-#: Game.Levels.Strings.L09_ConcatUnion
-msgid "Take §0 apart into its pieces with §1."
-msgstr ""
-
-#. §0: `[a] ++ v`
-#. §1: `a`
-#. §2: `v`
-#: Game.Levels.Strings.L03_Rewrite
-msgid "Both sides now compute to the same list: §0 is §1 in front of §2."
-msgstr ""
-
-#. §0: `n`
-#. §1: `n + 1`
-#: Game.Levels.DFA.L08_Omega
-msgid "If §0 is even, then §1 is odd."
-msgstr ""
-
-#. §0: `ext`
-#. §1: `Lang.union_comm`
-#: Game.Levels.Strings.L07_Ext
-msgid "This is the pattern for every equality of languages in the game: §0, then\n"
-"prove both directions.\n"
-"\n"
-"You proved a named result, §1. It is now in your inventory under\n"
-"*Theorems*, and you can use it in later levels."
+#. §0: `A ^ («{m}» + «{n}») * A`
+#. §1: `rfl`
+#: Game.Levels.Basics.L08_Powers
+msgid "Both sides are now §0, up to computation. §1."
 msgstr ""
 
 #. §0: `parityA`
-#: Game.Levels.DFA.L10_Parity
+#: Game.Levels.DFA.L11_Parity
 msgid "You now know *exactly* what §0 does on every input. One last step:\n"
 "turn this into a description of the language it accepts."
 msgstr ""
 
 #. §0: `constructor`
 #: Game.Levels.NFA.L04_PathNil
+#: Game.Levels.NFA.L06_Rejecting
 msgid "Two directions: §0."
-msgstr ""
-
-#. §0: `constructor`
-#. §1: `obtain ⟨h₁, h₂⟩ := h`
-#. §2: `h : A ∧ B`
-#. §3: `h₁ : A`
-#. §4: `h₂ : B`
-#. §5: `⟨`
-#. §6: `\\<`
-#. §7: `⟩`
-#. §8: `\\>`
-#: Game.Levels.Strings.L06_Obtain
-msgid "§0 builds an *and*. To *use* an *and* that you have as an assumption,\n"
-"take it apart: §1 replaces §2 by §3 and §4.\n"
-"\n"
-"(Type §5 as §6 and §7 as §8.)"
-msgstr ""
-
-#. §0: `if`
-#: Game.Levels.DFA.L09_IfThenElse
-msgid "Now the left §0 takes its second branch, and the right one its first."
 msgstr ""
 
 #. §0: `M.accepts`
@@ -838,20 +865,66 @@ msgid "§0 is the language of §1: the strings whose run from §2\n"
 "ends in an accepting state."
 msgstr ""
 
+#. §0: `dead`
+#: Game.Levels.DFA.L09_ABCorrect
+msgid "To check a machine, you followed every way a string can start, until either the\n"
+"string ended or the machine reached §0."
+msgstr ""
+
+#. §0: `if`
+#: Game.Levels.DFA.L10_IfThenElse
+msgid "Now the left §0 takes its second branch, and the right one its first."
+msgstr ""
+
+#. §0: `«{x}» ++ «{u}» ++ «{v}»`
+#. §1: `«{x}»`
+#. §2: `use «{u}» ++ «{v}»`
+#: Game.Levels.Basics.L04_PrefixTrans
+msgid "The longest string is now §0. What follows §1 in it? §2."
+msgstr ""
+
+#. §0: `«{y}»ᴿ ∈ A`
+#. §1: `«{x}»ᴿ ∈ B`
+#. §2: `exact ⟨«{y}»ᴿ, «{hy}», «{x}»ᴿ, «{hx}», rfl⟩`
+#: Game.Levels.Basics.L07_Reverse
+msgid "§0 and §1, in the right order:\n"
+"§2."
+msgstr ""
+
+#: Game.Levels.NFA.L06_Rejecting
+msgid "This is the difference between DFAs and NFAs in one line. A DFA has one run, so\n"
+"it rejects when that run fails. An NFA rejects only when *all* its paths fail."
+msgstr ""
+
+#. §0: `NFA.Path.nil`
+#. §1: `NFA.Path.cons`
+#. §2: `cases h`
+#. §3: `h : M.Path p w r`
+#. §4: `h`
+#. §5: `[]`
+#. §6: `nil`
+#. §7: `nil`
+#: Game.Levels.NFA.L04_PathNil
+msgid "So far you have *built* paths. To *use* a path you have as an assumption, take\n"
+"it apart. Since §0 and §1 are the only ways to build\n"
+"a path, any path must come from one of them.\n"
+"\n"
+"§2 does this for an assumption §3. It looks at which\n"
+"rules could have produced §4. For a path reading §5, only §6 fits, and\n"
+"§7 forces the two ends to be equal.\n"
+"\n"
+"This holds for *every* NFA."
+msgstr ""
+
 #. §0: `apply`
 #: Game.Levels.NFA.L02_Moves
 msgid "§0 works backwards: it fits the goal to the end of a rule and leaves you the\n"
 "rule's assumptions as new goals."
 msgstr ""
 
-#. §0: `rw`
-#: Game.Levels.DFA.L09_IfThenElse
-msgid "§0 closes the goal by itself when both sides become identical."
-msgstr ""
-
 #. §0: `a`
 #. §1: `«{q}»`
-#: Game.Levels.DFA.L10_Parity
+#: Game.Levels.DFA.L11_Parity
 msgid "The empty string has no §0s, so both sides compute to §1."
 msgstr ""
 
@@ -864,16 +937,20 @@ msgstr ""
 msgid "Now run the machine with §0."
 msgstr ""
 
-#. §0: `obtain`
-#. §1: `constructor`
-#: Game.Levels.Strings.L06_Obtain
-msgid "§0 takes things apart; §1 puts them together."
-msgstr ""
-
 #. §0: `even → odd → even`
 #. §1: `even`
 #: Game.Levels.DFA.L02_Accepts
 msgid "The run was §0, and §1 is accepting."
+msgstr ""
+
+#: Game.Levels.Subset.L03_Monotone
+msgid "The same holds for whole runs: starting from more states can only lead to more\n"
+"states, whatever string is read."
+msgstr ""
+
+#. §0: `rw [Lang.mem_rev] at «{hx}» «{hy}»`
+#: Game.Levels.Basics.L07_Reverse
+msgid "Unfold the reversals in both: §0."
 msgstr ""
 
 #. §0: `L₁ ∩ L₂`
@@ -894,24 +971,46 @@ msgid "To recognise §0, run a machine for each **at the same time**. The produc
 "First: the product's run is the pair of the two runs."
 msgstr ""
 
-#. §0: `x :: xs`
-#. §1: `cons`
-#. §2: `q`
-#. §3: `q`
-#. §4: `h : M.Path p (x :: xs) r`
-#. §5: `obtain _ | ⟨hq, hp⟩ := h`
-#. §6: `_`
-#. §7: `nil`
-#. §8: `⟨hq, hp⟩`
-#. §9: `cons`
-#: Game.Levels.NFA.L05_PathCons
-msgid "A path reading §0 must have come from the §1 rule: a first allowed\n"
-"move to some state §2, and a path from §3 reading the rest.\n"
+#. §0: `abDFA`
+#. §1: `a`
+#. §2: `ab`
+#. §3: `rcases w with _ | ⟨x, w⟩`
+#. §4: `w`
+#. §5: `x`
+#. §6: `cases x`
+#. §7: `a`
+#. §8: `b`
+#. §9: `step`
+#. §10: `dead`
+#. §11: `abDFA_dead`
+#. §12: `decide`
+#. §13: `dead`
+#. §14: `simp`
+#. §15: `⟪a⟫`
+#. §16: `⟪ab⟫`
+#. §17: `dead ∉ abDFA.accept`
+#. §18: `decide`
+#: Game.Levels.DFA.L09_ABCorrect
+msgid "Now prove that §0 accepts exactly the strings §1 and §2.\n"
 "\n"
-"You can take apart an assumption §4 with\n"
-"§5. The pattern has one slot per rule: §6 for §7\n"
-"(which can't apply, so Lean skips it) and §8 for the two facts §9\n"
-"needs."
+"The plan is to look at the string one symbol at a time:\n"
+"\n"
+"* §3 splits on whether §4 is empty or starts with a\n"
+"  symbol §5;\n"
+"* §6 splits on whether that symbol is §7 or §8;\n"
+"* §9 reads the symbol;\n"
+"* once the machine is in §10, §11 says it stays there.\n"
+"\n"
+"Goals about concrete strings can be checked with §12. In the branches\n"
+"that reach §13, §14 shows that the string is not §15 or §16, and\n"
+"leaves §17, which §18 checks."
+msgstr ""
+
+#. §0: `A ^ n`
+#. §1: `A ^ 0 = {ε}`
+#. §2: `A ^ (n + 1) = A ^ n * A`
+#: Game.Doc.Definitions
+msgid "§0: §1 and §2."
 msgstr ""
 
 #. §0: `a`
@@ -921,6 +1020,13 @@ msgid "Step 1, pigeonhole on powers of §0:\n"
 "§1."
 msgstr ""
 
+#. §0: `A ^ n`
+#. §1: `n`
+#. §2: `«{n}»`
+#: Game.Levels.Basics.L08_Powers
+msgid "§0 is defined by recursion on §1: induction on §2."
+msgstr ""
+
 #. §0: `containsAB`
 #. §1: `s2`
 #. §2: `s2`
@@ -928,27 +1034,47 @@ msgstr ""
 msgid "Reading nothing, §0 can get from §1 to §2."
 msgstr ""
 
+#. §0: `AB`
+#. §1: `a`
+#. §2: `b`
+#. §3: `aba`
+#. §4: `AB`
+#. §5: `⟪aba⟫`
+#. §6: `⟪`
+#. §7: `\\<<`
+#. §8: `⟫`
+#. §9: `\\>>`
+#. §10: `ε`
+#. §11: `x ++ y`
+#. §12: `y`
+#. §13: `x`
+#. §14: `⟪ab⟫ ++ ⟪a⟫`
+#. §15: `⟪aba⟫`
+#. §16: `rw [h]`
+#. §17: `h : u = ⟪ab⟫`
+#. §18: `u`
+#. §19: `⟪ab⟫`
+#. §20: `rfl`
+#. §21: `X = Y`
+#: Game.Levels.Basics.L01_Warmup
+msgid "An **alphabet** is a finite set of symbols. Our first alphabet is §0, with\n"
+"the two symbols §1 and §2.\n"
+"\n"
+"A **string** is a finite sequence of symbols, like §3. Strings over §4 are\n"
+"written §5 (type §6 as §7 and §8 as §9). The **empty string**,\n"
+"with no symbols at all, is §10. **Concatenation** §11 writes §12 after §13:\n"
+"§14 is §15.\n"
+"\n"
+"Every level is a theorem, proved by typing **tactics**, one per line, until no\n"
+"goal is left. Two tactics to start with:\n"
+"\n"
+"* §16 uses an equation §17 to replace §18 by §19 in the goal;\n"
+"* §20 proves §21 when both sides compute to the same thing."
+msgstr ""
+
 #. §0: `{aⁿbⁿ}`
 #: Game.Levels.NonRegular.L06_Anbn
 msgid "No DFA recognises §0."
-msgstr ""
-
-#. §0: `decide`
-#. §1: `∉`
-#. §2: `w ∉ L`
-#. §3: `¬ (w ∈ L)`
-#: Game.Levels.DFA.L03_Decide
-msgid "§0 checked both strings by running the machine. Note that §1 is\n"
-"*not in*: §2 means §3."
-msgstr ""
-
-#. §0: `u`
-#. §1: `a`
-#. §2: `u ++ v`
-#. §3: `a`
-#. §4: `v`
-#: Game.Levels.Strings.L03_Rewrite
-msgid "If §0 is the string §1, then §2 is §3 followed by §4."
 msgstr ""
 
 #. §0: `even`
@@ -958,11 +1084,10 @@ msgstr ""
 msgid "Starting in §0, after reading §1 the machine is in §2."
 msgstr ""
 
-#. §0: `«{v}» ∈ «{M}»`
-#. §1: `exact ⟨«{u}», «{hu}», «{v}», «{hv}», «{hw}»⟩`
-#: Game.Levels.Strings.L09_ConcatUnion
-msgid "Here §0, so prove the left side, then give\n"
-"the same split: §1."
+#. §0: `↔`
+#. §1: `constructor`
+#: Game.Levels.Basics.L06_LangEq
+msgid "Split the §0 with §1."
 msgstr ""
 
 #. §0: `s0 → s1`
@@ -987,6 +1112,12 @@ msgstr ""
 #: Game.Levels.DFA.L02_Accepts
 #: Game.Levels.NFA.L03_Accepts
 msgid "§0 accepts §1."
+msgstr ""
+
+#. §0: `rw [Lang.mem_rev, List.reverse_append]`
+#: Game.Levels.Basics.L07_Reverse
+msgid "In the goal, unfold the reversal and reverse the concatenation:\n"
+"§0."
 msgstr ""
 
 #: Game.Levels.Closure.L09_SymmDiff
@@ -1080,14 +1211,6 @@ msgid "Both starting states change as the machines read, so generalize both:\n"
 "§0."
 msgstr ""
 
-#. §0: `«{hmove}»`
-#. §1: `s0 → s2`
-#. §2: `a`
-#. §3: `cases «{hmove}»`
-#: Game.Levels.Subset.L03_NotS2
-msgid "§0 claims the move §1 on §2, which isn't in the table. §3."
-msgstr ""
-
 #. §0: `parityA`
 #. §1: `even`
 #. §2: `odd`
@@ -1110,25 +1233,9 @@ msgid "A **deterministic finite automaton** (DFA) has finitely many states. It r
 "The tactic §8 makes the machine read one symbol, so you can watch the run."
 msgstr ""
 
-#. §0: `NFA.Path.nil`
-#. §1: `NFA.Path.cons`
-#. §2: `cases h`
-#. §3: `h : M.Path p w r`
-#. §4: `h`
-#. §5: `[]`
-#. §6: `nil`
-#. §7: `nil`
-#: Game.Levels.NFA.L04_PathNil
-msgid "So far you have *built* paths. To *use* a path you have as an assumption, take\n"
-"it apart. Since §0 and §1 are the only ways to build\n"
-"a path, any path must come from one of them.\n"
-"\n"
-"§2 does this for an assumption §3. It looks at which\n"
-"rules could have produced §4. For a path reading §5, only §6 fits, and\n"
-"§7 forces the two ends to be equal.\n"
-"\n"
-"This holds for *every* NFA. In the next levels you'll prove a few general facts\n"
-"like this one and use them for the rest of the game."
+#. §0: `decide`
+#: Game.Levels.DFA.L09_ABCorrect
+msgid "Everything here is concrete: §0."
 msgstr ""
 
 #. §0: `s2`
@@ -1152,8 +1259,11 @@ msgid "Unfold both kinds of acceptance, and the start state:\n"
 "§0."
 msgstr ""
 
-#: Game.Levels.Strings.L06_Obtain
-msgid "Taking apart an *and*"
+#. §0: `∧`
+#. §1: `intro h`
+#. §2: `obtain ⟨hAB, hBA⟩ := h`
+#: Game.Levels.Basics.L06_LangEq
+msgid "Take the §0 apart: §1, then §2."
 msgstr ""
 
 #: Game.Levels.Subset.L06_Run
@@ -1164,10 +1274,18 @@ msgstr ""
 msgid "For a DFA viewed as an NFA, paths are runs."
 msgstr ""
 
+#: Game.Levels.Basics.L02_Assoc
+msgid "Associativity of concatenation"
+msgstr ""
+
 #. §0: `rw [NFA.path_nil_iff]`
 #: Game.Levels.NFA.L11_DFAPath
 msgid "Unfold the path: §0. Both sides then say the same\n"
 "thing, by computation."
+msgstr ""
+
+#: Game.Levels.DFA.L08_DeadState
+msgid "This is the induction hypothesis."
 msgstr ""
 
 #. §0: `«{ih}»`
@@ -1176,29 +1294,29 @@ msgstr ""
 #. §3: `AB.b ≠ AB.a`
 #. §4: `decide`
 #. §5: `rw [«{ih}», List.count_cons_of_ne (by decide)]`
-#: Game.Levels.DFA.L10_Parity
+#: Game.Levels.DFA.L11_Parity
 msgid "Rewrite the run with §0. On the right, the §1 doesn't change\n"
 "the count: §2 needs a proof of §3, which\n"
 "§4 provides. Try §5."
 msgstr ""
 
-#. §0: `s2`
-#. §1: `a`
-#. §2: `s0`
-#. §3: `s2`
-#. §4: `Set.mem_singleton_iff : p ∈ {q} ↔ p = q`
-#: Game.Levels.Subset.L03_NotS2
-msgid "§0 is *not* in the set after reading just §1: no single move gets from §2\n"
-"to §3.\n"
-"\n"
-"§4"
+#. §0: `xᴿ`
+#. §1: `x`
+#. §2: `εᴿ = ε`
+#. §3: `(a :: x)ᴿ = xᴿ ++ ⟪a⟫`
+#: Game.Doc.Definitions
+msgid "§0 is the reverse of §1: §2 and §3."
 msgstr ""
 
 #: Game.Levels.NFA
 msgid "Nondeterministic Automata"
 msgstr ""
 
-#: Game.Levels.DFA.L10_Parity
+#: Game.Levels.Basics.L08_Powers
+msgid "Powers of a language"
+msgstr ""
+
+#: Game.Levels.DFA.L11_Parity
 msgid "Where the machine ends up"
 msgstr ""
 
@@ -1215,9 +1333,13 @@ msgstr ""
 msgid "Two paths that meet can be glued into one."
 msgstr ""
 
-#: Game.Levels.Strings.L08_Concat
-msgid "The angle brackets build any *and* or *exists* at once, as long as you supply\n"
-"all the pieces in order."
+#. §0: `«{hr}»`
+#. §1: `«{S}»`
+#. §2: `«{r}»`
+#. §3: `obtain ⟨p, hp, hmove⟩ := «{hr}»`
+#: Game.Levels.Subset.L03_Monotone
+msgid "§0 says some state of §1 moves to §2. Take it apart:\n"
+"§3."
 msgstr ""
 
 #. §0: ```
@@ -1267,17 +1389,43 @@ msgstr ""
 #: Game.Doc.Theorems
 #: Game.Doc.Theorems
 #: Game.Doc.Theorems
-#: Game.Levels.Strings.L07_Ext
-#: Game.Levels.Strings.L09_ConcatUnion
+#: Game.Doc.Theorems
+#: Game.Doc.Theorems
+#: Game.Doc.Theorems
+#: Game.Doc.Theorems
+#: Game.Doc.Theorems
+#: Game.Doc.Theorems
+#: Game.Doc.Theorems
+#: Game.Doc.Theorems
+#: Game.Doc.Theorems
+#: Game.Doc.Theorems
+#: Game.Doc.Theorems
+#: Game.Doc.Theorems
+#: Game.Doc.Theorems
+#: Game.Levels.Basics.L02_Assoc
+#: Game.Levels.Basics.L02_Assoc
+#: Game.Levels.Basics.L03_Cancel
+#: Game.Levels.Basics.L03_Cancel
+#: Game.Levels.Basics.L04_PrefixTrans
+#: Game.Levels.Basics.L05_PrefixTotal
+#: Game.Levels.Basics.L05_PrefixTotal
+#: Game.Levels.Basics.L06_LangEq
+#: Game.Levels.Basics.L07_Reverse
+#: Game.Levels.Basics.L08_Powers
+#: Game.Levels.Basics.L09_StarStar
+#: Game.Levels.Basics.L09_StarStar
 #: Game.Levels.DFA.L05_FlipFlip
 #: Game.Levels.DFA.L06_OnlyB
 #: Game.Levels.DFA.L07_Append
-#: Game.Levels.DFA.L09_IfThenElse
-#: Game.Levels.DFA.L10_Parity
-#: Game.Levels.DFA.L11_Language
+#: Game.Levels.DFA.L08_DeadState
+#: Game.Levels.DFA.L09_ABCorrect
+#: Game.Levels.DFA.L10_IfThenElse
+#: Game.Levels.DFA.L11_Parity
+#: Game.Levels.DFA.L12_Language
 #: Game.Levels.NFA.L02_Moves
 #: Game.Levels.NFA.L04_PathNil
 #: Game.Levels.NFA.L05_PathCons
+#: Game.Levels.NFA.L06_Rejecting
 #: Game.Levels.NFA.L07_Wait
 #: Game.Levels.NFA.L08_Stay
 #: Game.Levels.NFA.L09_Glue
@@ -1295,6 +1443,7 @@ msgstr ""
 #: Game.Levels.Closure.L08_RegUnion
 #: Game.Levels.Closure.L09_SymmDiff
 #: Game.Levels.Subset.L01_SubsetStep
+#: Game.Levels.Subset.L03_Monotone
 #: Game.Levels.Subset.L04_Nil
 #: Game.Levels.Subset.L05_OneSymbol
 #: Game.Levels.Subset.L06_Run
@@ -1313,8 +1462,8 @@ msgstr ""
 
 #. §0: `a`
 #. §1: `step`
-#: Game.Levels.DFA.L10_Parity
-#: Game.Levels.DFA.L10_Parity
+#: Game.Levels.DFA.L11_Parity
+#: Game.Levels.DFA.L11_Parity
 msgid "First symbol §0: read it with §1."
 msgstr ""
 
@@ -1345,6 +1494,37 @@ msgstr ""
 msgid "§0 is the number of times the symbol §1 occurs in §2."
 msgstr ""
 
+#. §0: `A∗`
+#. §1: `A∗`
+#. §2: `A∗`
+#. §3: `A∗ * A∗ = A∗`
+#. §4: `⊆`
+#. §5: `u ∈ A ^ m`
+#. §6: `v ∈ A ^ n`
+#. §7: `u ++ v ∈ A ^ m * A ^ n`
+#. §8: `A ^ (m + n)`
+#. §9: `Lang.pow_add`
+#. §10: `⊇`
+#. §11: `w = w ++ ε`
+#. §12: `ε ∈ A ^ 0`
+#. §13: `Lang.mem_star : w ∈ A∗ ↔ ∃ n, w ∈ A ^ n`
+#. §14: `rw [h] at h₁ h₂ ⊢`
+#. §15: `use n`
+#. §16: `∃ n, …`
+#: Game.Levels.Basics.L09_StarStar
+msgid "**Final level of this world.** Concatenating two strings of §0 gives a string of\n"
+"§1, and every string of §2 arises this way. So\n"
+"\n"
+"§3.\n"
+"\n"
+"* §4: if §5 and §6, then §7, which is\n"
+"  §8 by §9.\n"
+"* §10: §11, and §12.\n"
+"\n"
+"§13. §14 rewrites in two\n"
+"assumptions and the goal at once. §15 proves §16 by naming the witness."
+msgstr ""
+
 #. §0: `anbn = {aⁿbⁿ | n ∈ ℕ}`
 #. §1: `w ∈ anbn ↔ ∃ n, w = List.replicate n .a ++ List.replicate n .b`
 #: Game.Doc.Definitions
@@ -1355,11 +1535,22 @@ msgstr ""
 msgid "Learn DFAs, NFAs, closure properties and non-regularity by proving them in Lean."
 msgstr ""
 
+#. §0: `ab`
+#. §1: `dead`
+#. §2: `step`
+#. §3: `rw [abDFA_dead]`
+#. §4: `simp`
+#. §5: `decide`
+#: Game.Levels.DFA.L09_ABCorrect
+msgid "Every symbol after §0 leads to §1:\n"
+"§2, §3, §4, §5."
+msgstr ""
+
 #. §0: `if`
 #. §1: `rw [if_pos «{h}»]`
 #. §2: `(«{n}» + 1) % 2 = 0`
 #. §3: `rw [if_pos «{h}», if_neg (by omega)]`
-#: Game.Levels.DFA.L09_IfThenElse
+#: Game.Levels.DFA.L10_IfThenElse
 msgid "The left §0 takes its first branch: §1.\n"
 "On the right, §2 is false. You can prove that inside the\n"
 "rewrite: §3."
@@ -1373,25 +1564,16 @@ msgid "NFAs can guess; DFAs can't. Does guessing let NFAs recognise more languag
 "prove it correct."
 msgstr ""
 
-#. §0: `rfl`
-#. §1: `X = Y`
-#. §2: `X`
-#. §3: `Y`
-#: Game.Levels.Strings.L01_Append
-msgid "Lean can glue these two concrete strings itself and see that both sides\n"
-"are the same list. The tactic §0 proves a goal §1 when §2 and §3\n"
-"compute to the same thing."
-msgstr ""
-
-#. §0: `«{hp}»`
-#. §1: `«{p}»`
-#. §2: `{s0}`
-#. §3: `«{p}» = s0`
-#. §4: `rw [Set.mem_singleton_iff] at «{hp}»`
-#. §5: `rw [«{hp}»] at «{hmove}»`
-#: Game.Levels.Subset.L03_NotS2
-msgid "§0 says §1 is in §2, so §3.\n"
-"§4, then §5."
+#. §0: `A * B`
+#. §1: `A.concat B`
+#. §2: `A`
+#. §3: `B`
+#. §4: `w ∈ A * B ↔ ∃ u ∈ A, ∃ v ∈ B, w = u ++ v`
+#: Game.Doc.Definitions
+msgid "§0 (also written §1) contains every string that splits as a\n"
+"string of §2 followed by a string of §3:\n"
+"\n"
+"§4"
 msgstr ""
 
 #. §0: `have`
@@ -1430,8 +1612,17 @@ msgid "Step 4: so §0 would be in §1. Switch back with §2,\n"
 "and take it apart."
 msgstr ""
 
+#. §0: `«{v}»ᴿ`
+#. §1: `Bᴿ`
+#. §2: `«{v}» ∈ B`
+#. §3: `have hv' : «{v}»ᴿ ∈ Bᴿ := by rw [Lang.mem_rev, List.reverse_reverse]; exact «{hv}»`
+#: Game.Levels.Basics.L07_Reverse
+msgid "§0 is in §1, because reversing it gives back §2:\n"
+"§3."
+msgstr ""
+
 #. §0: `Parity.flip_flip`
-#: Game.Levels.DFA.L09_IfThenElse
+#: Game.Levels.DFA.L10_IfThenElse
 msgid "You proved §0 earlier."
 msgstr ""
 
@@ -1439,12 +1630,16 @@ msgstr ""
 msgid "The complement machine"
 msgstr ""
 
+#: Game.Levels.Basics.L03_Cancel
+msgid "Concatenation on the left can be cancelled."
+msgstr ""
+
 #: Game.Levels.Closure.L09_SymmDiff
 msgid "And a complement."
 msgstr ""
 
-#: Game.Levels.Strings.L03_Rewrite
-msgid "Rewriting"
+#: Game.Levels.Subset.L01_SubsetStep
+msgid "Tracking every guess"
 msgstr ""
 
 #. §0: `Parity.flip`
@@ -1458,10 +1653,6 @@ msgid "§0 swaps the two states. Flipping twice should change nothing,\n"
 "\n"
 "There are only two states, so check them one by one: §2 splits the\n"
 "goal into one case for §3 and one for §4."
-msgstr ""
-
-#: Game.Levels.Subset.L01_SubsetStep
-msgid "Tracking every guess"
 msgstr ""
 
 #. §0: `u ++ v`
@@ -1502,11 +1693,6 @@ msgid "§0 is in the next set because §1 moves to it. Nest the brackets:\n"
 "§2."
 msgstr ""
 
-#. §0: `cases`
-#: Game.Levels.NFA.L06_DeadEnd
-msgid "§0 on an impossible fact closes the goal: there is nothing left to prove."
-msgstr ""
-
 #. §0: `M.toDFA`
 #. §1: `S`
 #. §2: `M`
@@ -1536,6 +1722,38 @@ msgid "An NFA may be in several states at once, depending on its guesses. A DFA 
 "of states: for an NFA with §10 states, the DFA has §11."
 msgstr ""
 
+#. §0: `A * B`
+#. §1: `AB`
+#. §2: `u ++ v`
+#. §3: `u ∈ A`
+#. §4: `v ∈ B`
+#. §5: `w ∈ A * B`
+#. §6: `∃ u ∈ A, ∃ v ∈ B, w = u ++ v`
+#. §7: `Aᴿ`
+#. §8: `A`
+#. §9: `w ∈ Aᴿ ↔ wᴿ ∈ A`
+#. §10: `Lang.mem_rev`
+#. §11: `(A * B)ᴿ = Bᴿ * Aᴿ`
+#. §12: `List.reverse_append : (x ++ y)ᴿ = yᴿ ++ xᴿ`
+#. §13: `List.reverse_reverse : xᴿᴿ = x`
+#. §14: `have h : P := by …`
+#. §15: `P`
+#: Game.Levels.Basics.L07_Reverse
+msgid "Two operations on languages:\n"
+"\n"
+"* **concatenation** §0, often written §1: all strings §2 with\n"
+"  §3 and §4. So §5 means §6;\n"
+"* **reversal** §7: the reverses of the strings of §8. So §9,\n"
+"  which is §10.\n"
+"\n"
+"Reversing a concatenation swaps the order: §11. For strings:\n"
+"\n"
+"* §12\n"
+"* §13\n"
+"\n"
+"§14 proves a fact §15 and adds it to your assumptions."
+msgstr ""
+
 #. §0: `u`
 #. §1: `v`
 #. §2: `u ++ w ∈ M.accepts ↔ v ++ w ∈ M.accepts`
@@ -1544,7 +1762,7 @@ msgid "If §0 and §1 reach the same state, then §2."
 msgstr ""
 
 #. §0: `constructor`
-#: Game.Levels.DFA.L11_Language
+#: Game.Levels.DFA.L12_Language
 msgid "Now both sides are false. Prove the two directions with §0."
 msgstr ""
 
@@ -1573,6 +1791,19 @@ msgstr ""
 msgid "Regular languages"
 msgstr ""
 
+#. §0: `even → odd → odd`
+#. §1: `rfl`
+#. §2: `step`
+#: Game.Levels.DFA.L01_Run
+msgid "You watched the run §0.\n"
+"\n"
+"§1 proves this too, by computing the whole run at once. §2 shows each\n"
+"state along the way.\n"
+"\n"
+"Running a machine on a *concrete* string is computation. Soon you will prove\n"
+"things about runs on *every* string, where computing is no longer enough."
+msgstr ""
+
 #. §0: `«{L}»`
 #. §1: `obtain ⟨σ, hσ, M, rfl⟩ := «{h}»`
 #: Game.Levels.Closure.L03_RegCompl
@@ -1591,25 +1822,23 @@ msgstr ""
 msgid "§0: the product accepting when at least one accepts."
 msgstr ""
 
-#: Game.Levels.Strings
+#: Game.Levels.Basics
 msgid "Strings and Languages"
 msgstr ""
 
-#. §0: `a :: v`
-#. §1: `a`
-#. §2: `v`
-#: Game.Levels.Strings.L03_Rewrite
-msgid "Here §0 means the string that starts with §1 and continues with §2.\n"
-"Every non-empty string has this shape, which is how machines will read strings:\n"
-"one symbol at a time from the front."
-msgstr ""
-
-#: Game.Levels.Strings.L06_Obtain
-msgid "Now build the *and* in the goal, in the other order."
+#: Game.Levels.Basics.L05_PrefixTotal
+msgid "Two prefixes of the same string are comparable."
 msgstr ""
 
 #: Game.Levels.NonRegular.L03_CountA
 msgid "Counting a's"
+msgstr ""
+
+#. §0: `«{ht}»`
+#. §1: `obtain ⟨rfl, hxy⟩ := «{ht}»`
+#: Game.Levels.Basics.L05_PrefixTotal
+msgid "§0 says the first symbols agree and the tails match. Take it apart,\n"
+"substituting the symbols: §1."
 msgstr ""
 
 #. §0: `«{h₁}»`
@@ -1648,6 +1877,25 @@ msgid "**Boss level.** The language §0 is **not regular**: no DFA\n"
 "For an iff §14, §15 is the direction §16."
 msgstr ""
 
+#. §0: `x :: xs`
+#. §1: `cons`
+#. §2: `q`
+#. §3: `q`
+#. §4: `h : M.Path p (x :: xs) r`
+#. §5: `obtain _ | ⟨hq, hp⟩ := h`
+#. §6: `_`
+#. §7: `nil`
+#. §8: `⟨hq, hp⟩`
+#. §9: `cons`
+#: Game.Levels.NFA.L05_PathCons
+msgid "A path reading §0 must have come from the §1 rule: a first allowed\n"
+"move to some state §2, and a path from §3 reading the rest.\n"
+"\n"
+"You can take apart an assumption §4 with\n"
+"§5. The pattern has one slot per rule: §6 for §7,\n"
+"which can't apply here, and §8 for the two facts §9 needs."
+msgstr ""
+
 #. §0: `«{M}»`
 #. §1: `aⁱ`
 #. §2: `aʲ`
@@ -1657,36 +1905,18 @@ msgid "Step 3: §0 can't tell §1 from §2:\n"
 "§3."
 msgstr ""
 
-#: Game.Levels.Strings.L02_Membership
-msgid "Languages are sets"
-msgstr ""
-
 #. §0: `rfl`
 #: Game.Levels.Subset.L01_SubsetStep
 msgid "This is the definition of the move, so both sides are the same by §0."
 msgstr ""
 
-#. §0: `w`
-#. §1: `{M.start}`
-#. §2: `{M.start}`
-#. §3: `S`
-#. §4: `generalizing S`
-#. §5: `rw [DFA.evalFrom_cons]`
-#. §6: `step`
-#. §7: `step`
-#: Game.Levels.Subset.L06_Run
-msgid "Third step: put the two together by induction on §0.\n"
-"\n"
-"You only care about starting from §1. But after the first symbol the\n"
-"subset machine is in some *other* set, so an induction hypothesis about\n"
-"§2 alone would be useless. That's why the statement is about **every**\n"
-"starting set §3, and why you need §4.\n"
-"\n"
-"Proving a *stronger* statement can make the induction *easier*: the hypothesis\n"
-"you get is stronger too.\n"
-"\n"
-"(Here, use §5 rather than §6. §7 would also\n"
-"expand the next set into its definition, which the next rewrite doesn't want.)"
+#: Game.Levels.Basics.L06_LangEq
+msgid "Two languages are equal iff each is contained in the other."
+msgstr ""
+
+#. §0: `rw`
+#: Game.Levels.Basics.L02_Assoc
+msgid "§0 closed the goal by itself: after the last rewrite, both sides were identical."
 msgstr ""
 
 #: Game.Levels.Subset.L08_Regular
@@ -1695,33 +1925,14 @@ msgstr ""
 
 #. §0: `«{h'}»`
 #. §1: `have h₂ : parityA.start.flip ∉ parityA.accept := by decide`
-#: Game.Levels.DFA.L11_Language
+#: Game.Levels.DFA.L12_Language
 msgid "§0 claims the flipped start state is accepting. That's false, and\n"
 "a concrete fact: §1."
 msgstr ""
 
-#. §0: `s1`
-#. §1: `containsAB`
-#. §2: `a`
-#. §3: `a`
-#. §4: `s1`
-#. §5: `NFA.path_cons_iff`
-#. §6: `rw [...] at h`
-#: Game.Levels.NFA.L06_DeadEnd
-msgid "From §0, §1 has no move on §2. So no path reading §3 starts in §4,\n"
-"whatever state you try to end in.\n"
-"\n"
-"Use §5 on the assumption (§6), then check every\n"
-"state the first move could go to."
-msgstr ""
-
 #. §0: `cases «{x}»`
-#: Game.Levels.DFA.L10_Parity
+#: Game.Levels.DFA.L11_Parity
 msgid "What happens depends on the first symbol. Split with §0."
-msgstr ""
-
-#: Game.Levels.Strings.L08_Concat
-msgid "Concatenation"
 msgstr ""
 
 #. §0: `M.Path p w r`
@@ -1766,17 +1977,6 @@ msgid "Once in §0, §1 stays there whatever it reads. Same idea as the\n"
 "last level."
 msgstr ""
 
-#. §0: `L.concat M`
-#. §1: `L`
-#. §2: `M`
-#. §3: `w ∈ L.concat M ↔ ∃ u ∈ L, ∃ v ∈ M, w = u ++ v`
-#: Game.Doc.Definitions
-msgid "§0 contains every string that splits as a string of §1 followed by a\n"
-"string of §2:\n"
-"\n"
-"§3"
-msgstr ""
-
 #. §0: `Lang α`
 #. §1: `α`
 #. §2: `w ∈ L`
@@ -1798,6 +1998,11 @@ msgid "§0 is the type of languages over the alphabet §1: sets of strings.\n"
 "* §10: the strings with property §11"
 msgstr ""
 
+#. §0: `obtain ⟨v, rfl⟩ := «{h₂}»`
+#: Game.Levels.Basics.L04_PrefixTrans
+msgid "And the second: §0."
+msgstr ""
+
 #. §0: `a`
 #. §1: `have ha := congrArg (List.count AB.a) «{h}»`
 #: Game.Levels.NonRegular.L05_Exponents
@@ -1811,6 +2016,13 @@ msgstr ""
 #: Game.Doc.Theorems
 msgid "Pigeonhole: for §0 with §1 infinite and §2 finite,\n"
 "§3."
+msgstr ""
+
+#. §0: `«{h}»`
+#. §1: `exact «{h}» «{f}» «{hpath}» «{hf}»`
+#: Game.Levels.NFA.L06_Rejecting
+msgid "§0 says this path can't end in an accepting state:\n"
+"§1."
 msgstr ""
 
 #. §0: `«{hf}»`
@@ -1840,24 +2052,35 @@ msgid "§0 splits the proof into two cases, one with §1 and one\n"
 "with §2."
 msgstr ""
 
-#. §0: `ext w`
-#. §1: `L = M`
-#. §2: `w ∈ L ↔ w ∈ M`
-#. §3: `w`
-#. §4: `A ↔ B`
-#. §5: `constructor`
-#. §6: `A → B`
-#. §7: `B → A`
-#. §8: `obtain h | h := h`
-#: Game.Levels.Strings.L07_Ext
-msgid "Two languages are equal when they contain the same strings. The tactic §0\n"
-"turns the goal §1 into §2 for an arbitrary string §3.\n"
+#. §0: `x`
+#. §1: `y`
+#. §2: `x ≼ y`
+#. §3: `y`
+#. §4: `x`
+#. §5: `x ≼ y  ⟺  ∃ t, y = x ++ t`
+#. §6: `x ≼ y`
+#. §7: `y ≼ z`
+#. §8: `x ≼ z`
+#. §9: `obtain ⟨u, rfl⟩ := h`
+#. §10: `h : x ≼ y`
+#. §11: `y = x ++ u`
+#. §12: `use t`
+#. §13: `∃ t, …`
+#. §14: `t`
+#. §15: `Str.append_assoc x u v`
+#. §16: `x ++ u ++ v = x ++ (u ++ v)`
+#: Game.Levels.Basics.L04_PrefixTrans
+msgid "§0 is a **prefix** of §1, written §2, when §3 is §4 followed by something:\n"
 "\n"
-"An *iff* §4 is two implications, so §5 splits it into\n"
-"§6 and §7.\n"
+"§5\n"
 "\n"
-"Finally, an *or* in an assumption is taken apart into two cases with\n"
-"§8: one case where the left side holds, one where the right side holds."
+"Being a prefix is **transitive**: if §6 and §7, then §8.\n"
+"\n"
+"* §9 unpacks §10 and *substitutes* §11\n"
+"  everywhere;\n"
+"* §12 proves §13 by naming the witness §14;\n"
+"* theorems you have proved can be used like assumptions: §15\n"
+"  is a proof of §16."
 msgstr ""
 
 #. §0: `containsAB`
@@ -1868,27 +2091,19 @@ msgid "**World complete.** NFAs can guess, and guessing made §0 easy to\n"
 "Do they recognise more? That question is the subject of the Determinization world."
 msgstr ""
 
+#. §0: `|x|`
+#. §1: `x`
+#: Game.Doc.Definitions
+msgid "§0 is the length of the string §1."
+msgstr ""
+
 #: Game.Levels.NFA.L12_SameLanguage
 #: Game.Levels.Subset.L07_Accepts
 msgid "Same language"
 msgstr ""
 
-#. §0: `constructor`
-#: Game.Levels.Strings.L05_Inter
-msgid "Use §0 to split the goal into two."
-msgstr ""
-
-#. §0: `p ∈ {s0}`
-#. §1: `p → s1`
-#. §2: `a`
-#. §3: `p = s0`
-#. §4: `{s0}`
-#. §5: `rfl`
-#. §6: `exact ⟨.s0, rfl, rfl⟩`
-#: Game.Levels.Subset.L02_Track
-msgid "The goal asks for a state §0 with a move §1 on §2. Take\n"
-"§3: being in §4 and the move are both true by §5.\n"
-"§6"
+#: Game.Levels.DFA.L08_DeadState
+msgid "Reading nothing, the machine stays where it is."
 msgstr ""
 
 #. §0: `w`
@@ -1910,8 +2125,17 @@ msgid "The key claim: after reading §0 from a set §1, the subset machine is in
 "exactly those of §7."
 msgstr ""
 
-#: Game.Levels.Strings.L05_Inter
-msgid "Second part."
+#. §0: `p ∈ {s0}`
+#. §1: `p → s1`
+#. §2: `a`
+#. §3: `p = s0`
+#. §4: `{s0}`
+#. §5: `rfl`
+#. §6: `exact ⟨.s0, rfl, rfl⟩`
+#: Game.Levels.Subset.L02_Track
+msgid "The goal asks for a state §0 with a move §1 on §2. Take\n"
+"§3: being in §4 and the move are both true by §5.\n"
+"§6"
 msgstr ""
 
 #. §0: `«{f}»`
@@ -1920,6 +2144,11 @@ msgstr ""
 #: Game.Levels.Subset.L07_Accepts
 msgid "§0 is in the final set, reached from §1, and it's accepting.\n"
 "§2"
+msgstr ""
+
+#. §0: `rw [← h]`
+#: Game.Levels.Basics.L08_Powers
+msgid "§0 rewrites from right to left."
 msgstr ""
 
 #. §0: `α`
@@ -1938,14 +2167,49 @@ msgid "A nondeterministic finite automaton over alphabet §0 with states §1:\n"
 "* §7: the set of accepting states"
 msgstr ""
 
+#. §0: `x`
+#. §1: `y`
+#. §2: `z`
+#. §3: `x ≼ y ∨ y ≼ x`
+#. §4: `z`
+#. §5: `x`
+#. §6: `y`
+#. §7: `z`
+#. §8: `induction' x with a x ih generalizing y z`
+#. §9: `left`
+#. §10: `right`
+#. §11: `∨`
+#. §12: `rcases y with _ | ⟨b, y⟩`
+#. §13: `y`
+#. §14: `ε`
+#. §15: `b :: y`
+#. §16: `List.cons.injEq : (a :: x = b :: y) = (a = b ∧ x = y)`
+#. §17: `⟨s, h⟩`
+#. §18: `∃`
+#. §19: `s`
+#. §20: `h`
+#: Game.Levels.Basics.L05_PrefixTotal
+msgid "If §0 and §1 are both prefixes of the same string §2, one of them is a prefix\n"
+"of the other: §3. Picture both as initial segments of §4; the\n"
+"shorter one is a prefix of the longer one.\n"
+"\n"
+"Proving this needs **induction on §5**, and the induction hypothesis must work\n"
+"for *any* §6 and §7, since both shrink when you remove the first symbol. Use\n"
+"§8.\n"
+"\n"
+"More tools:\n"
+"\n"
+"* §9 / §10 choose a side of an §11;\n"
+"* §12 splits on whether §13 is §14 or §15;\n"
+"* §16: two non-empty\n"
+"  strings are equal exactly when their first symbols and their tails are;\n"
+"* §17 proves an §18 by giving the witness §19 and a proof §20."
+msgstr ""
+
 #. §0: `rw [DFA.mem_accepts, NFA.mem_accepts, NFA.toDFA_start, NFA.toDFA_evalFrom]`
 #: Game.Levels.Subset.L07_Accepts
 msgid "Unfold both acceptances, the start set, and the run:\n"
 "§0."
-msgstr ""
-
-#: Game.Levels.NFA.L06_DeadEnd
-msgid "A dead end"
 msgstr ""
 
 #. §0: `containsAB.toDFA`
@@ -1962,15 +2226,6 @@ msgid "Run §0 from §1 on the string §2. §3 could have\n"
 "\n"
 "§6 works on the subset machine too: it shows the next set as\n"
 "§7."
-msgstr ""
-
-#. §0: `constructor`
-#: Game.Levels.Strings.L07_Ext
-msgid "Split the *iff* with §0."
-msgstr ""
-
-#: Game.Levels.Strings.L04_Subset
-msgid "Every language is contained in its union with another language."
 msgstr ""
 
 #: Game
@@ -1992,13 +2247,24 @@ msgid "Every DFA has a **start state** and a set of **accepting states**. It acc
 "§4."
 msgstr ""
 
-#. §0: `exact h`
-#. §1: `h`
-#. §2: `h`
-#: Game.Levels.Strings.L02_Membership
-msgid "§0 closes a goal with a proof §1 you already have. Lean accepted §2 even\n"
-"though the goal was written as a membership: it unfolded the definition and saw\n"
-"the same statement underneath."
+#: Game.Levels.Basics.L07_Reverse
+msgid "The reverse of a concatenation is the concatenation of the reverses, swapped."
+msgstr ""
+
+#. §0: `ε`
+#: Game.Levels.Basics.L05_PrefixTotal
+msgid "§0 is a prefix of everything, so take the right side."
+msgstr ""
+
+#. §0: `aa…`
+#. §1: `dead`
+#. §2: `rw [abDFA_dead]`
+#: Game.Levels.DFA.L09_ABCorrect
+msgid "§0 leads to §1. Read the symbol, then use §2."
+msgstr ""
+
+#: Game.Levels.Basics.L04_PrefixTrans
+msgid "Being a prefix is transitive."
 msgstr ""
 
 #. §0: `aⁱbʲ`
@@ -2032,6 +2298,11 @@ msgstr ""
 msgid "intermediate goal solved! 🎉"
 msgstr ""
 
+#. §0: `rw [← Lang.pow_add]`
+#: Game.Levels.Basics.L09_StarStar
+msgid "By the law of exponents: §0, then give the split."
+msgstr ""
+
 #. §0: `Set «{σ}»`
 #. §1: `exact ⟨Set «{σ}», inferInstance, «{M}».toDFA, NFA.toDFA_accepts «{M}»⟩`
 #: Game.Levels.Subset.L08_Regular
@@ -2063,6 +2334,10 @@ msgstr ""
 msgid "Reading §0 = reading §1, then reading §2."
 msgstr ""
 
+#: Game.Levels.Basics.L09_StarStar
+msgid "The Kleene star is closed under concatenation."
+msgstr ""
+
 #. §0: `ε, x, xx, xxx, …`
 #. §1: `Finite.exists_ne_map_eq_of_infinite (f : α → β) : ∃ i j, i ≠ j ∧ f i = f j`
 #. §2: `f`
@@ -2091,7 +2366,7 @@ msgstr ""
 #. §0: `«{h}»`
 #. §1: `«{w}»`
 #. §2: `constructor`
-#: Game.Levels.DFA.L11_Language
+#: Game.Levels.DFA.L12_Language
 msgid "Both sides are now true: the start state is accepting, and §0 says\n"
 "§1 is in the language. Prove the two directions with §2."
 msgstr ""
@@ -2105,10 +2380,16 @@ msgstr ""
 msgid "Running a machine"
 msgstr ""
 
-#. §0: `«{h}»`
-#. §1: `obtain h | h := «{h}»`
-#: Game.Levels.Strings.L07_Ext
-msgid "§0 is an *or*. Split into two cases with §1."
+#. §0: `A∗ = ⋃ n, A ^ n`
+#. §1: `A`
+#: Game.Doc.Definitions
+msgid "The Kleene star §0: all concatenations of finitely many strings of §1."
+msgstr ""
+
+#. §0: `b`
+#. §1: `dead`
+#: Game.Levels.DFA.L09_ABCorrect
+msgid "A string starting with §0 goes straight to §1."
 msgstr ""
 
 #. §0: `s0`
@@ -2117,17 +2398,41 @@ msgstr ""
 msgid "Stay in §0 for the first symbol: §1."
 msgstr ""
 
-#. §0: `«{hw}»`
-#. §1: `«{w}»`
-#. §2: `obtain ⟨h₁, h₂⟩ := «{hw}»`
-#: Game.Levels.Strings.L06_Obtain
-msgid "§0 says §1 is in both languages. Take it apart with\n"
-"§2."
+#. §0: `S ⊆ T`
+#. §1: `S`
+#. §2: `T`
+#. §3: `NFA.mem_toDFA_step`
+#. §4: `r`
+#. §5: `S`
+#. §6: `p ∈ S`
+#. §7: `r`
+#: Game.Levels.Subset.L03_Monotone
+msgid "If the subset machine starts from a bigger set of states, it can only reach\n"
+"more states after one symbol, never fewer. In other words, its step is\n"
+"**monotone**: if §0, then the next set from §1 is contained in the next\n"
+"set from §2.\n"
+"\n"
+"Recall §3: §4 is in the next set from §5 exactly when some\n"
+"§6 can move to §7."
 msgstr ""
 
 #. §0: `b`
 #: Game.Levels.DFA.L06_OnlyB
 msgid "Now read the first §0."
+msgstr ""
+
+#. §0: `left`
+#. §1: `obtain ⟨u, hu⟩ := «{h}»`
+#. §2: `exact ⟨u, by rw [hu, List.cons_append]⟩`
+#: Game.Levels.Basics.L05_PrefixTotal
+msgid "Put the symbol back in front: §0, §1, then\n"
+"§2."
+msgstr ""
+
+#. §0: `«{h}»`
+#. §1: `rw [Lang.mem_rev] at «{h}»`
+#: Game.Levels.Basics.L07_Reverse
+msgid "Unfold the reversal in §0: §1."
 msgstr ""
 
 #. §0: `inferInstance`
@@ -2136,17 +2441,17 @@ msgid "§0 asks Lean to find a standard fact by itself, such as\n"
 "\"a product of finite types is finite\"."
 msgstr ""
 
+#. §0: `ext r`
+#: Game.Levels.Subset.L04_Nil
+msgid "Two sets are equal when they have the same elements: §0."
+msgstr ""
+
 #. §0: `parityA`
 #. §1: `q`
 #. §2: `a`
 #. §3: `q.flip`
-#: Game.Levels.DFA.L10_Parity
+#: Game.Levels.DFA.L11_Parity
 msgid "§0 ends in §1 after an even number of §2s, and in §3 otherwise."
-msgstr ""
-
-#. §0: `ext r`
-#: Game.Levels.Subset.L04_Nil
-msgid "Two sets are equal when they have the same elements: §0."
 msgstr ""
 
 #. §0: `intro h`
@@ -2156,19 +2461,40 @@ msgid "Suppose it were regular: §0, then get the machine with\n"
 "§1."
 msgstr ""
 
-#. §0: `a`
-#. §1: `s1`
-#: Game.Levels.NFA.L06_DeadEnd
-msgid "No path reading §0 starts in §1."
-msgstr ""
-
 #. §0: `rw [NFA.mem_accepts]`
 #: Game.Levels.NFA.L03_Accepts
 msgid "Unfold acceptance: §0."
 msgstr ""
 
+#. §0: `containsAB`
+#. §1: `ab`
+#. §2: `u ++ ⟪ab⟫ ++ v`
+#. §3: `s0`
+#. §4: `u`
+#. §5: `ab`
+#. §6: `s0`
+#. §7: `s2`
+#. §8: `s2`
+#. §9: `v`
+#. §10: `containsAB_wait`
+#. §11: `containsAB_ab`
+#. §12: `containsAB_stay`
+#. §13: `NFA.path_append`
+#. §14: `u ++ ⟪ab⟫ ++ v`
+#. §15: `(u ++ ⟪ab⟫) ++ v`
+#: Game.Levels.NFA.L10_ContainsAB
+msgid "**Boss level.** §0 accepts every string that contains §1.\n"
+"\n"
+"A path for §2: wait in §3 through §4, read §5 from §6 to\n"
+"§7, then stay in §8 through §9. You have proved each piece:\n"
+"§10, §11, §12. Glue them with\n"
+"§13.\n"
+"\n"
+"Here §14 means §15."
+msgstr ""
+
 #. §0: `ite_flip_succ`
-#: Game.Levels.DFA.L10_Parity
+#: Game.Levels.DFA.L11_Parity
 msgid "This is exactly §0."
 msgstr ""
 
@@ -2219,24 +2545,27 @@ msgstr ""
 msgid "No DFA recognises the strings with equally many §0s and §1s."
 msgstr ""
 
-#. §0: `M.compl = { M with accept := M.acceptᶜ }`
-#: Game.Doc.Definitions
-msgid "§0: the same machine, with accepting\n"
-"and rejecting states swapped."
+#. §0: `u`
+#. §1: `ab`
+#. §2: `u ++ a`
+#. §3: `aba`
+#: Game.Levels.Basics.L01_Warmup
+msgid "If §0 is §1, then §2 is §3."
 msgstr ""
 
 #: Game.Levels.Subset.L06_Run
 msgid "Strengthening the induction"
 msgstr ""
 
-#. §0: `«{hq}»`
-#. §1: `s1`
-#. §2: `«{q}»`
-#. §3: `a`
-#. §4: `cases «{q}»`
-#: Game.Levels.NFA.L06_DeadEnd
-msgid "§0 claims there is a move from §1 to §2 on §3. Check each state:\n"
-"§4."
+#. §0: `M.compl = { M with accept := M.acceptᶜ }`
+#: Game.Doc.Definitions
+msgid "§0: the same machine, with accepting\n"
+"and rejecting states swapped."
+msgstr ""
+
+#. §0: `dead`
+#: Game.Levels.DFA.L08_DeadState
+msgid "Once in §0, the machine stays there."
 msgstr ""
 
 #: Game.Levels.Closure.L07_RegInter
@@ -2247,6 +2576,46 @@ msgstr ""
 #: Game.Levels.NFA.L09_Glue
 msgid "Make the first symbol of the goal visible, then unfold the path:\n"
 "§0."
+msgstr ""
+
+#. §0: `abDFA`
+#. §1: `a`
+#. §2: `ab`
+#. §3: `a`
+#. §4: `b`
+#. §5: `start`
+#. §6: `sawA`
+#. §7: `dead`
+#. §8: `sawA`
+#. §9: `dead`
+#. §10: `sawAB`
+#. §11: `sawAB`
+#. §12: `dead`
+#. §13: `dead`
+#. §14: `dead`
+#. §15: `dead`
+#. §16: `dead`
+#. §17: `start`
+#. §18: `sawA`
+#. §19: `sawAB`
+#. §20: `dead`
+#. §21: `dead`
+#. §22: `dead`
+#. §23: `dead`
+#: Game.Levels.DFA.L08_DeadState
+msgid "Here is a second machine, §0. It accepts exactly the strings §1 and §2.\n"
+"\n"
+"| state | reading §3 | reading §4 |\n"
+"|---|---|---|\n"
+"| §5 | §6 | §7 |\n"
+"| §8 | §9 | §10 |\n"
+"| §11 | §12 | §13 |\n"
+"| §14 | §15 | §16 |\n"
+"\n"
+"It starts in §17 and accepts in §18 and §19.\n"
+"\n"
+"Any wrong symbol sends it to §20, and nothing leads out of §21 again.\n"
+"Prove this: from §22, the machine stays in §23 whatever it reads."
 msgstr ""
 
 #. §0: `NFA.mem_accepts : w ∈ M.accepts ↔ ∃ f ∈ M.accept, M.Path M.start w f`
@@ -2268,8 +2637,12 @@ msgid "An NFA **accepts** a string if *some* path from the start state ends in a
 "still have to show that §6 works."
 msgstr ""
 
+#: Game.Levels.NFA.L06_Rejecting
+msgid "An NFA rejects a string iff every path reading it ends outside the accepting states."
+msgstr ""
+
 #. §0: `by_cases h : «{n}» % 2 = 0`
-#: Game.Levels.DFA.L09_IfThenElse
+#: Game.Levels.DFA.L10_IfThenElse
 msgid "Split on the condition on the left: §0."
 msgstr ""
 
@@ -2279,11 +2652,21 @@ msgstr ""
 msgid "The two states §0 and §1."
 msgstr ""
 
+#. §0: `ab`
+#. §1: `sawAB`
+#: Game.Levels.DFA.L09_ABCorrect
+msgid "§0 so far: the machine is in §1. Is anything left?"
+msgstr ""
+
 #. §0: `parityA`
 #. §1: `abbab`
 #. §2: `ba`
 #: Game.Levels.DFA.L03_Decide
 msgid "§0 accepts §1 but not §2."
+msgstr ""
+
+#: Game.Levels.Basics.L02_Assoc
+msgid "Concatenation of strings is associative."
 msgstr ""
 
 #. §0: `(«{x}» :: «{xs}») ++ «{v}»`
@@ -2294,7 +2677,16 @@ msgid "§0 doesn't show its first symbol yet. The theorem\n"
 "§1 rewrites it to §2."
 msgstr ""
 
-#: Game.Levels.DFA.L09_IfThenElse
+#. §0: `«{w}»ᴿ = «{u}» ++ «{v}»`
+#. §1: `«{w}»`
+#. §2: `«{v}»ᴿ ++ «{u}»ᴿ`
+#. §3: `have hw : «{w}» = «{v}»ᴿ ++ «{u}»ᴿ := by rw [← List.reverse_append, ← «{huv}», List.reverse_reverse]`
+#: Game.Levels.Basics.L07_Reverse
+msgid "Since §0, the string §1 itself is §2. Prove it:\n"
+"§3."
+msgstr ""
+
+#: Game.Levels.DFA.L10_IfThenElse
 msgid "If-then-else"
 msgstr ""
 
@@ -2303,20 +2695,50 @@ msgstr ""
 msgid "§0 does not accept every string."
 msgstr ""
 
-#. §0: `aⁱbʲ`
-#. §1: `count`
-#. §2: `List.count_append : (l₁ ++ l₂).count a = l₁.count a + l₂.count a`
-#. §3: `List.count_replicate_self : (List.replicate n a).count a = n`
-#. §4: `List.count_replicate : (List.replicate n b).count a = if b == a then n else 0`
-#. §5: `b == a`
-#: Game.Levels.NonRegular.L03_CountA
-msgid "To tell the strings §0 apart, count their letters. Three facts about §1:\n"
+#. §0: `x : List α`
+#. §1: `α`
+#. §2: `ε`
+#. §3: `x ++ y`
+#. §4: `x`
+#. §5: `y`
+#. §6: `|x|`
+#. §7: `x`
+#. §8: `xᴿ`
+#. §9: `x`
+#. §10: `x ≼ y`
+#. §11: `x`
+#. §12: `y`
+#. §13: `y = x ++ z`
+#. §14: `z`
+#. §15: `A : Lang α`
+#. §16: `Aᴿ`
+#. §17: `A`
+#. §18: `A * B`
+#. §19: `u ++ v`
+#. §20: `u ∈ A`
+#. §21: `v ∈ B`
+#. §22: `A ^ n`
+#. §23: `A`
+#. §24: `A ^ 0 = {ε}`
+#. §25: `A ^ (n + 1) = A ^ n * A`
+#. §26: `A∗`
+#. §27: `A`
+#. §28: `⋃ n, A ^ n`
+#: Game.Levels.Basics
+msgid "Automata read **strings** and recognise **languages**. This world defines both\n"
+"and proves their basic properties.\n"
 "\n"
-"* §2\n"
-"* §3\n"
-"* §4\n"
-"\n"
-"(§5 asks whether the symbols are equal; Lean can compute the answer.)"
+"* A **string** §0 is a finite sequence of symbols from an alphabet §1.\n"
+"* §2 is the empty string.\n"
+"* §3 is the concatenation of §4 and §5.\n"
+"* §6 is the length of §7.\n"
+"* §8 is the reverse of §9, the same symbols in the opposite order.\n"
+"* §10 says §11 is a prefix of §12: §13 for some string §14.\n"
+"* A **language** §15 is a set of strings.\n"
+"* §16 is the reverse of §17: the reverses of its strings.\n"
+"* §18 is the concatenation of languages: all §19 with §20 and §21.\n"
+"* §22 is a power of §23: §24 and §25.\n"
+"* §26 is the Kleene star of §27: §28."
 msgstr ""
 
 #. §0: `ext w`
@@ -2371,8 +2793,15 @@ msgstr ""
 
 #. §0: `«{h'}»`
 #. §1: `«{h}»`
-#: Game.Levels.DFA.L11_Language
+#: Game.Levels.DFA.L12_Language
 msgid "§0 says the count is even, and §1 says it isn't."
+msgstr ""
+
+#. §0: `rw [Lang.pow_zero, Lang.mul_eps]`
+#. §1: `m + 0`
+#. §2: `m`
+#: Game.Levels.Basics.L08_Powers
+msgid "§0, then both sides agree by computation (§1 is §2)."
 msgstr ""
 
 #. §0: `M.compl`
@@ -2387,22 +2816,8 @@ msgid "§0 accepts exactly the strings §1 rejects.\n"
 "You'll also want §4."
 msgstr ""
 
-#. §0: `ext w`
-#. §1: `constructor`
-#: Game.Levels.Strings.L09_ConcatUnion
-msgid "As always for an equality of languages, start with §0 and §1."
-msgstr ""
-
-#: Game.Levels.Strings.L05_Inter
 #: Game.Levels.Closure.L05_Inter
 msgid "Intersection"
-msgstr ""
-
-#. §0: `a`
-#. §1: `{s0}`
-#. §2: `s2`
-#: Game.Levels.Subset.L03_NotS2
-msgid "After reading §0 from §1, §2 is not a possible state."
 msgstr ""
 
 #. §0: `x :: xs`
@@ -2411,11 +2826,11 @@ msgstr ""
 msgid "A path reading §0 is a first move followed by a path reading §1."
 msgstr ""
 
-#. §0: `intro`
-#. §1: `left`
-#. §2: `right`
-#: Game.Levels.Strings.L04_Subset
-msgid "You now know how to prove a subset (§0) and an *or* (§1 or §2)."
+#. §0: `«{w}»`
+#. §1: `intro h hw`
+#: Game.Levels.NFA.L06_Rejecting
+msgid "Now assume every path fails, and suppose §0 were accepted:\n"
+"§1."
 msgstr ""
 
 #. §0: `++`
@@ -2424,6 +2839,17 @@ msgstr ""
 #: Game.Levels.NonRegular.L01_Indist
 msgid "Unfold both acceptances, split both runs at the §0, then use §1:\n"
 "§2."
+msgstr ""
+
+#. §0: `rcases h with pattern`
+#. §1: `h`
+#. §2: `obtain pattern := h`
+#. §3: `rcases y with _ | ⟨b, y⟩`
+#. §4: `y = ε`
+#. §5: `y = b :: y`
+#: Game.Doc.Tactics
+msgid "§0 takes §1 apart by cases, like §2.\n"
+"On a string, §3 splits into §4 and §5."
 msgstr ""
 
 #. §0: `step`
@@ -2439,20 +2865,25 @@ msgid "Each closure property has this shape: a construction on machines, a proof
 "that it works, and a short wrap-up about regular languages."
 msgstr ""
 
+#. §0: `«{h}»`
+#. §1: `«{w}»ᴿ`
+#. §2: `A`
+#. §3: `B`
+#. §4: `obtain ⟨u, hu, v, hv, huv⟩ := «{h}»`
+#: Game.Levels.Basics.L07_Reverse
+msgid "§0 says §1 splits into a string of §2 and a string of §3:\n"
+"§4."
+msgstr ""
+
 #. §0: `parityA`
 #. §1: `a`
-#: Game.Levels.DFA.L11_Language
+#: Game.Levels.DFA.L12_Language
 msgid "§0 accepts exactly the strings with an even number of §1s."
 msgstr ""
 
-#. §0: `«{w}»`
-#: Game.Levels.Strings.L07_Ext
-msgid "In this case §0 is in the left language, which is\n"
-"on the right of the goal."
-msgstr ""
-
-#: Game.Levels.Strings.L01_Append
-msgid "Strings are lists"
+#. §0: `cases «{x}»`
+#: Game.Levels.DFA.L09_ABCorrect
+msgid "Which symbol comes first? §0."
 msgstr ""
 
 #. §0: `NFA.Path.nil`
@@ -2482,6 +2913,25 @@ msgid "If §0, then §1. Count the §2s on both sides, then the §3s.\n"
 "function to both sides. For example, §7."
 msgstr ""
 
+#. §0: `«{w}»`
+#. §1: `«{w}» ++ ε`
+#. §2: `ε ∈ A∗`
+#. §3: `have he : ε ∈ A∗ := by rw [Lang.mem_star]; use 0; rfl`
+#: Game.Levels.Basics.L09_StarStar
+msgid "Write §0 as §1. First, §2:\n"
+"§3."
+msgstr ""
+
+#. §0: `«{u}» ++ «{v}»`
+#. §1: `use «{m}» + «{n}»`
+#: Game.Levels.Basics.L09_StarStar
+msgid "Which power is §0 in? §1."
+msgstr ""
+
+#: Game.Levels.NFA.L06_Rejecting
+msgid "Rejecting a string"
+msgstr ""
+
 #: Game.Levels.Subset.L09_Combined
 msgid "**World complete.** NFAs, DFAs, and the closure properties all fit together:\n"
 "design each piece with whatever machine is easiest, and the theory guarantees\n"
@@ -2490,19 +2940,35 @@ msgid "**World complete.** NFAs, DFAs, and the closure properties all fit togeth
 "But are *all* languages regular? The last world answers that."
 msgstr ""
 
-#: Game.Levels.Strings.L09_ConcatUnion
-msgid "Concatenation distributes over union"
+#. §0: `M₁.inter M₂`
+#. §1: ```
+#. def DFA.inter (M₁ : DFA α σ₁) (M₂ : DFA α σ₂) :=
+#.   M₁.prod M₂ {s | s.1 ∈ M₁.accept ∧ s.2 ∈ M₂.accept}
+#. ```
+#. §2: `s.1`
+#. §3: `s.2`
+#. §4: `s`
+#. §5: `unfold DFA.inter`
+#. §6: `M₁.inter M₂`
+#. §7: `prod`
+#. §8: `DFA.prod_start`
+#. §9: `(M₁.prod M₂ acc).start = (M₁.start, M₂.start)`
+#: Game.Levels.Closure.L05_Inter
+msgid "§0 is the product that accepts when **both** machines accept:\n"
+"\n"
+"§1\n"
+"\n"
+"Here §2 and §3 are the two components of the pair §4.\n"
+"\n"
+"§5 replaces §6 by its definition, so that theorems\n"
+"about §7 apply. You'll also want §8:\n"
+"§9."
 msgstr ""
 
-#. §0: `have h₂ : [AB.a] ∉ parityA.accepts := by decide`
+#. §0: `have h₂ : ⟪a⟫ ∉ parityA.accepts := by decide`
 #: Game.Levels.DFA.L04_Counterexample
 msgid "Now prove that the string is *not* accepted. It is a concrete\n"
 "question: §0."
-msgstr ""
-
-#. §0: `obtain ⟨q, hq, hp⟩ := «{h}»`
-#: Game.Levels.NFA.L06_DeadEnd
-msgid "Take it apart: §0."
 msgstr ""
 
 #. §0: `AB.b == AB.a`
@@ -2531,6 +2997,36 @@ msgid "§0 is needed whenever the thing you induct over changes another\n"
 "with every symbol."
 msgstr ""
 
+#. §0: `x ++ y = x ++ z`
+#. §1: `y = z`
+#. §2: `x`
+#. §3: `a`
+#. §4: `a :: s`
+#. §5: `b :: t`
+#. §6: `a = b`
+#. §7: `s = t`
+#. §8: `List.cons.injEq : (a :: s = b :: t) = (a = b ∧ s = t)`
+#. §9: `rw [h₁, h₂] at h`
+#. §10: `h`
+#. §11: `obtain ⟨h₁, h₂⟩ := h`
+#. §12: `h : P ∧ Q`
+#. §13: `exact h`
+#. §14: `h`
+#: Game.Levels.Basics.L03_Cancel
+msgid "If §0, then §1: a common beginning can be cancelled.\n"
+"\n"
+"Again, induction on §2. In the step, both sides start with the same symbol §3.\n"
+"Two strings §4 and §5 are equal exactly when §6 and §7:\n"
+"\n"
+"§8\n"
+"\n"
+"New tools:\n"
+"\n"
+"* §9 rewrites in the assumption §10 instead of the goal;\n"
+"* §11 splits an assumption §12 into its two halves;\n"
+"* §13 closes the goal with a proof §14 of exactly that statement."
+msgstr ""
+
 #. §0: `containsAB`
 #. §1: `ab`
 #: Game.Levels.NFA.L10_ContainsAB
@@ -2541,27 +3037,17 @@ msgstr ""
 msgid "Finite automata, proved"
 msgstr ""
 
-#. §0: `parityA`
-#. §1: `a`
-#. §2: `n`
-#. §3: `n + 1`
-#. §4: `omega`
-#. §5: `+`
-#. §6: `-`
-#. §7: `%`
-#. §8: `=`
-#. §9: `≠`
-#: Game.Levels.DFA.L08_Omega
-msgid "§0 counts §1s modulo 2. To reason about it we need small facts about\n"
-"remainders, such as: if §2 is even then §3 is not.\n"
-"\n"
-"§4 proves goals built from §5, §6, numbers, §7 by a constant,\n"
-"comparisons and §8/§9 over the natural numbers, using your assumptions."
+#. §0: `dead`
+#: Game.Levels.DFA.L08_DeadState
+msgid "A state like this is called a **dead state** or a **rejecting sink**. Since\n"
+"§0 is not accepting, every string that reaches it is rejected."
 msgstr ""
 
-#. §0: `omega`
-#: Game.Levels.DFA.L08_Omega
-msgid "This is a job for §0."
+#. §0: `a`
+#. §1: `step`
+#. §2: `sawA`
+#: Game.Levels.DFA.L09_ABCorrect
+msgid "First symbol §0: read it with §1. The machine is now in §2."
 msgstr ""
 
 #. §0: `rw [DFA.mem_accepts]`
@@ -2579,22 +3065,6 @@ msgstr ""
 msgid "Two things to show: §0 is accepting, and there is a path. §1."
 msgstr ""
 
-#: Game.Levels.Strings.L04_Subset
-msgid "Now the goal is one of your assumptions."
-msgstr ""
-
-#. §0: `NFA.toDFA_start : M.toDFA.start = {M.start}`
-#. §1: `M.toDFA.accept`
-#. §2: `obtain`
-#. §3: `∃`
-#: Game.Levels.Subset.L07_Accepts
-msgid "The subset machine accepts exactly the strings the NFA accepts.\n"
-"\n"
-"§0. A set is accepting when it\n"
-"contains an accepting state, so membership in §1 can be taken apart\n"
-"with §2 like any §3."
-msgstr ""
-
 #: Game.Levels.Closure.L09_SymmDiff
 msgid "Symmetric difference"
 msgstr ""
@@ -2610,7 +3080,7 @@ msgid "§0: the product accepting when both accept."
 msgstr ""
 
 #. §0: `rw [DFA.mem_accepts, parityA_evalFrom]`
-#: Game.Levels.DFA.L11_Language
+#: Game.Levels.DFA.L12_Language
 msgid "Unfold acceptance and use what you know about runs:\n"
 "§0."
 msgstr ""
@@ -2634,7 +3104,7 @@ msgid "Rewrite with §0, then use the §1 rule."
 msgstr ""
 
 #. §0: `rw [if_pos «{h}»]`
-#: Game.Levels.DFA.L11_Language
+#: Game.Levels.DFA.L12_Language
 msgid "The count is even, so the run ends in the start state: §0."
 msgstr ""
 
@@ -2648,20 +3118,14 @@ msgstr ""
 msgid "Do the same rewriting in §0. It then says §1."
 msgstr ""
 
-#: Game.Levels.Subset.L03_NotS2
-msgid "What can't happen"
-msgstr ""
-
-#. §0: `w`
-#. §1: `w`
-#: Game.Levels.Strings.L02_Membership
-msgid "If §0 has length 2, then §1 is in the language of strings of length 2."
-msgstr ""
-
 #. §0: `rw [DFA.prod_start, DFA.prod_evalFrom]`
 #: Game.Levels.Closure.L05_Inter
 msgid "Rewrite the start state and the run:\n"
 "§0."
+msgstr ""
+
+#: Game.Levels.Basics.L03_Cancel
+msgid "Cancellation"
 msgstr ""
 
 #. §0: `«{h₁}»`
@@ -2670,19 +3134,6 @@ msgstr ""
 #: Game.Levels.NFA.L09_Glue
 msgid "§0 reads nothing, so §1. Get that equation with\n"
 "§2."
-msgstr ""
-
-#. §0: `even → odd → odd`
-#. §1: `rfl`
-#. §2: `step`
-#: Game.Levels.DFA.L01_Run
-msgid "You watched the run §0.\n"
-"\n"
-"(§1 would also have worked here: Lean can compute the whole run at once.\n"
-"§2 lets you see each state along the way.)\n"
-"\n"
-"Running a machine on a *concrete* string is computation. Soon you will prove\n"
-"things about runs on *every* string, where computing is no longer enough."
 msgstr ""
 
 #: Game.Levels.DFA.L04_Counterexample
@@ -2696,25 +3147,69 @@ msgid "Containing §0 and an even number of §1s is regular."
 msgstr ""
 
 #. §0: `ab`
-#. §1: `a`
-#. §2: `aba`
-#: Game.Levels.Strings.L01_Append
-msgid "Gluing §0 and §1 gives §2."
-msgstr ""
-
-#. §0: `ab`
 #. §1: `have h₁ := NFA.path_append (containsAB_wait «{u}») containsAB_ab`
 #: Game.Levels.NFA.L10_ContainsAB
 msgid "First glue the waiting and the §0:\n"
 "§1."
 msgstr ""
 
-#: Game.Levels.NonRegular.L04_CountB
-msgid "Counting b's"
+#. §0: `NFA.toDFA_start : M.toDFA.start = {M.start}`
+#. §1: `M.toDFA.accept`
+#. §2: `obtain`
+#. §3: `∃`
+#. §4: `Set.mem_singleton_iff : p ∈ {q} ↔ p = q`
+#: Game.Levels.Subset.L07_Accepts
+msgid "The subset machine accepts exactly the strings the NFA accepts.\n"
+"\n"
+"§0. A set is accepting when it\n"
+"contains an accepting state, so membership in §1 can be taken apart\n"
+"with §2 like any §3.\n"
+"\n"
+"§4 turns membership in a one-element set\n"
+"into an equation."
 msgstr ""
 
-#: Game.Levels.DFA.L08_Omega
-msgid "Even and odd numbers"
+#. §0: `α`
+#. §1: `α`
+#. §2: `List α`
+#. §3: `ε`
+#. §4: `a :: x`
+#. §5: `a`
+#. §6: `x`
+#. §7: `ε ++ y = y`
+#. §8: `(a :: x) ++ y = a :: (x ++ y)`
+#. §9: `List.cons_append`
+#. §10: `x ++ y ++ z`
+#. §11: `(x ++ y) ++ z`
+#. §12: `++`
+#. §13: `x`
+#. §14: `induction' x with a x ih`
+#. §15: `x = ε`
+#. §16: `x = a :: x`
+#. §17: `ih`
+#. §18: `x`
+#: Game.Levels.Basics.L02_Assoc
+msgid "Strings work over any alphabet §0: a string over §1 is a list, §2. Every\n"
+"string is either\n"
+"\n"
+"* the empty string §3, or\n"
+"* §4, the symbol §5 followed by the string §6.\n"
+"\n"
+"Concatenation is defined by recursion on the *left* string:\n"
+"\n"
+"* §7\n"
+"* §8, which is the theorem §9.\n"
+"\n"
+"Concatenation is associative: §10 means §11, and it doesn't\n"
+"matter where the brackets go.\n"
+"\n"
+"Since §12 recurses on its left argument, prove this by **induction on §13**.\n"
+"§14 leaves two goals: one for §15, and one for\n"
+"§16 with the induction hypothesis §17 about the shorter §18."
+msgstr ""
+
+#: Game.Levels.NonRegular.L04_CountB
+msgid "Counting b's"
 msgstr ""
 
 #. §0: `«{w}»`
@@ -2724,20 +3219,10 @@ msgstr ""
 msgid "Induction on §0, generalizing §1."
 msgstr ""
 
-#. §0: `u = [AB.a]`
-#. §1: `v = [AB.b]`
-#. §2: `rfl`
-#. §3: `exact ⟨[AB.a], rfl, [AB.b], rfl, rfl⟩`
-#: Game.Levels.Strings.L08_Concat
-msgid "Which split works? Take §0 and §1. Each of the three\n"
-"remaining facts is true by computation, so each proof is §2.\n"
-"Try §3."
-msgstr ""
-
 #. §0: `False`
 #. §1: `exfalso`
 #. §2: `exact «{h₂}» «{h'}»`
-#: Game.Levels.DFA.L11_Language
+#: Game.Levels.DFA.L12_Language
 msgid "Your assumptions contradict each other, but the goal isn't §0.\n"
 "Use §1 first, then §2."
 msgstr ""
@@ -2746,49 +3231,25 @@ msgstr ""
 msgid "Finding the ab"
 msgstr ""
 
-#. §0: `generalizing`
-#: Game.Levels.DFA.L11_Language
-msgid "**World complete.** You proved that a machine recognises a language: the core\n"
-"skill of this game. The recipe was:\n"
-"\n"
-"1. describe the run from **every** state (induction, §0);\n"
-"2. read off acceptance from the start state.\n"
-"\n"
-"Next: machines that can guess."
-msgstr ""
-
 #: Game
 msgid "Prove the classic results about finite automata and regular languages,\n"
 "one level at a time."
 msgstr ""
 
+#. §0: `A = B`
+#. §1: `intro h`
+#. §2: `rw [h]`
+#: Game.Levels.Basics.L06_LangEq
+msgid "Assume §0 with §1, then §2: every language is a subset\n"
+"of itself."
+msgstr ""
+
 #. §0: `parityA`
 #. §1: `«{h}»`
-#. §2: `have h₁ := «{h}» [AB.a]`
+#. §2: `have h₁ := «{h}» ⟪a⟫`
 #: Game.Levels.DFA.L04_Counterexample
 msgid "Find a string that §0 rejects, and apply §1 to it,\n"
 "for example §2."
-msgstr ""
-
-#. §0: `∉`
-#. §1: `intro h`
-#: Game.Levels.Subset.L03_NotS2
-msgid "§0 is *not*: assume the opposite with §1."
-msgstr ""
-
-#. §0: `aⁿbⁿ`
-#: Game.Levels.NonRegular.L07_Balanced
-msgid "**Game complete!**\n"
-"\n"
-"You started with strings and lists. Along the way you have proved:\n"
-"\n"
-"* exactly which language a DFA recognises;\n"
-"* that NFAs recognise the same languages as DFAs, via the subset construction;\n"
-"* that regular languages are closed under complement, intersection and union;\n"
-"* that §0 and the balanced strings are **not** regular.\n"
-"\n"
-"These are the core theorems of a first course on finite automata, and you proved\n"
-"every one of them yourself, checked by Lean."
 msgstr ""
 
 #. §0: `decide`
@@ -2801,18 +3262,17 @@ msgid "For a fixed string, acceptance is a yes-or-no question that a computer ca
 "every string."
 msgstr ""
 
+#. §0: `«{w}»`
+#. §1: `obtain ⟨x, hx, y, hy, rfl⟩ := «{h}»`
+#: Game.Levels.Basics.L07_Reverse
+#: Game.Levels.Basics.L09_StarStar
+msgid "Unpack the concatenation, substituting §0:\n"
+"§1."
+msgstr ""
+
 #. §0: `intro h`
 #: Game.Levels.DFA.L04_Counterexample
 msgid "Assume the claim: §0."
-msgstr ""
-
-#. §0: `«{v}» ∈ «{M}» ∪ «{N}»`
-#. §1: `left`
-#. §2: `have hv' : «{v}» ∈ «{M}» ∪ «{N}» := by left; exact «{hv}»`
-#: Game.Levels.Strings.L09_ConcatUnion
-msgid "You need §0, which is itself an *or*. Inside angle\n"
-"brackets, you can't use §1, but you can prove it separately first:\n"
-"§2."
 msgstr ""
 
 #: Game.Levels.Closure.L02_ComplAccepts
@@ -2825,25 +3285,22 @@ msgstr ""
 msgid "Get both machines with §0, using §1 as before."
 msgstr ""
 
+#. §0: `ext w`
+#. §1: `rw [DFA.mem_accepts, Set.mem_setOf_eq]`
+#: Game.Levels.DFA.L09_ABCorrect
+msgid "An equality of languages: §0, then unfold both sides with\n"
+"§1."
+msgstr ""
+
+#. §0: `ext w`
+#. §1: `constructor`
+#: Game.Levels.Basics.L06_LangEq
+msgid "Compare the strings: §0, then §1."
+msgstr ""
+
 #. §0: `«{ih}»`
 #: Game.Levels.DFA.L06_OnlyB
 msgid "This is exactly the induction hypothesis §0."
-msgstr ""
-
-#. §0: `AB`
-#. §1: `AB.a`
-#. §2: `AB.b`
-#. §3: `aba`
-#. §4: `[AB.a, AB.b, AB.a]`
-#. §5: `.a`
-#. §6: `++`
-#: Game.Levels.Strings.L01_Append
-msgid "Every machine in this game reads **strings**. A string is a list of symbols.\n"
-"Our alphabet §0 has two symbols, §1 and §2, and Lean writes a string\n"
-"like §3 as the list §4. When the type is clear, you may\n"
-"shorten a symbol to §5.\n"
-"\n"
-"Gluing two strings together is written §6."
 msgstr ""
 
 #. §0: `even`
@@ -2854,10 +3311,29 @@ msgid "The run ended in §0. Is §1 an accepting state? The accepting set\n"
 "is §2, so this is true by computation."
 msgstr ""
 
+#: Game.Levels.Basics.L06_LangEq
+msgid "Equality of languages"
+msgstr ""
+
+#. §0: `abDFA`
+#. §1: `a`
+#. §2: `ab`
+#: Game.Levels.DFA.L09_ABCorrect
+msgid "§0 accepts exactly §1 and §2."
+msgstr ""
+
 #. §0: `b`
 #. §1: `parityA`
 #: Game.Levels.DFA.L06_OnlyB
 msgid "Reading only §0s leaves §1 where it started."
+msgstr ""
+
+#. §0: `x`
+#. §1: `ε`
+#. §2: `y ++ z`
+#. §3: `rfl`
+#: Game.Levels.Basics.L02_Assoc
+msgid "Here §0 is §1, and both sides compute to §2. §3."
 msgstr ""
 
 #. §0: ```
@@ -2883,17 +3359,17 @@ msgid "A language is **regular** if some DFA with finitely many states recognise
 "§6 gets replaced by §7 everywhere."
 msgstr ""
 
-#: Game.Levels.Strings.L09_ConcatUnion
-msgid "Concatenation distributes over union."
+#: Game.Levels.Basics.L09_StarStar
+msgid "Closure under concatenation"
 msgstr ""
 
-#. §0: `«{w}» ∈ «{L}»`
-#. §1: `«{w}» ∈ «{M}»`
-#. §2: `left`
-#. §3: `right`
-#: Game.Levels.Strings.L04_Subset
-msgid "The goal is an *or*: §0 or §1. Use §2 to say you\n"
-"will prove the left side, or §3 for the right side."
+#. §0: `x ≼ y`
+#. §1: `x`
+#. §2: `y`
+#. §3: `y = x ++ z`
+#. §4: `z`
+#: Game.Doc.Definitions
+msgid "§0: §1 is a prefix of §2, that is, §3 for some string §4."
 msgstr ""
 
 #. §0: `a`
@@ -2978,11 +3454,6 @@ msgid "Reading §0 never changes the state of §1, so reading §2 any number of\
 "The theorem §12 says §13."
 msgstr ""
 
-#. §0: `intro h`
-#: Game.Levels.Strings.L07_Ext
-msgid "Introduce the assumption with §0."
-msgstr ""
-
 #: Game.Levels.NFA.L04_PathNil
 msgid "Taking a path apart: nothing read"
 msgstr ""
@@ -3000,7 +3471,14 @@ msgid "The same for §0. This time the §1 comes *first*, as in §2, and Lean ca
 "§5, and let §6 finish."
 msgstr ""
 
-#: Game.Levels.DFA.L11_Language
+#. §0: `step`
+#. §1: `dead`
+#. §2: `dead`
+#: Game.Levels.DFA.L08_DeadState
+msgid "Read the first symbol with §0. From §1, every symbol leads back to §2."
+msgstr ""
+
+#: Game.Levels.DFA.L12_Language
 msgid "The language of parityA"
 msgstr ""
 
@@ -3023,6 +3501,11 @@ msgid "A **deterministic finite automaton** is the simplest kind of computer: fi
 "and finally prove *exactly* which language a machine recognises."
 msgstr ""
 
+#. §0: `obtain ⟨u, rfl⟩ := «{h₁}»`
+#: Game.Levels.Basics.L04_PrefixTrans
+msgid "Unpack the first prefix: §0."
+msgstr ""
+
 #. §0: `exfalso`
 #. §1: `False`
 #: Game.Doc.Tactics
@@ -3032,9 +3515,43 @@ msgstr ""
 
 #. §0: `«{h₁}»`
 #. §1: `s2`
-#. §2: `«{u}» ++ [a, b]`
+#. §2: `«{u}» ++ ⟪ab⟫`
 #: Game.Levels.NFA.L10_ContainsAB
 msgid "§0 gets you to §1 after §2. Glue the rest."
+msgstr ""
+
+#. §0: `ext w`
+#. §1: `constructor`
+#: Game.Levels.Basics.L07_Reverse
+msgid "An equality of languages: §0, then §1."
+msgstr ""
+
+#. §0: `intro r hr`
+#: Game.Levels.Subset.L03_Monotone
+msgid "A subset: take a state in the left set with §0."
+msgstr ""
+
+#. §0: `a`
+#. §1: `{s0}`
+#. §2: `s1`
+#: Game.Levels.Subset.L02_Track
+msgid "After reading §0 from §1, §2 is among the possible states."
+msgstr ""
+
+#. §0: `∪`
+#. §1: `apply Lang.IsRegular.union`
+#: Game.Levels.Closure.L09_SymmDiff
+msgid "The outermost operation is §0: §1."
+msgstr ""
+
+#. §0: `cases q`
+#: Game.Levels.DFA.L05_FlipFlip
+msgid "Split on the state with §0."
+msgstr ""
+
+#. §0: `a`
+#: Game.Levels.DFA.L10_IfThenElse
+msgid "One more §0 swaps the outcome."
 msgstr ""
 
 #. §0: `parityA`
@@ -3048,7 +3565,7 @@ msgstr ""
 #. §8: `cases`
 #. §9: `step`
 #. §10: `ite_flip_succ`
-#: Game.Levels.DFA.L10_Parity
+#: Game.Levels.DFA.L11_Parity
 msgid "Time to describe §0 on **every** string and **every** starting state:\n"
 "it ends where it started if the string has an even number of §1s, and in the\n"
 "other state otherwise.\n"
@@ -3062,55 +3579,10 @@ msgid "Time to describe §0 on **every** string and **every** starting state:\n"
 "and the result §10 from the last level."
 msgstr ""
 
-#. §0: `a`
-#: Game.Levels.DFA.L09_IfThenElse
-msgid "One more §0 swaps the outcome."
-msgstr ""
-
-#. §0: `cases q`
-#: Game.Levels.DFA.L05_FlipFlip
-msgid "Split on the state with §0."
-msgstr ""
-
-#. §0: `∪`
-#. §1: `apply Lang.IsRegular.union`
-#: Game.Levels.Closure.L09_SymmDiff
-msgid "The outermost operation is §0: §1."
-msgstr ""
-
-#. §0: `a`
-#. §1: `{s0}`
-#. §2: `s1`
-#: Game.Levels.Subset.L02_Track
-msgid "After reading §0 from §1, §2 is among the possible states."
-msgstr ""
-
 #. §0: `b`
 #. §1: `have hb := congrArg (List.count AB.b) «{h}»`
 #: Game.Levels.NonRegular.L05_Exponents
 msgid "And the §0s: §1."
-msgstr ""
-
-#. §0: `L.concat M`
-#. §1: `L`
-#. §2: `M`
-#. §3: `w ∈ L.concat M`
-#. §4: `∃ u ∈ L, ∃ v ∈ M, w = u ++ v`
-#. §5: `∃`
-#. §6: `⟨u, proof u ∈ L, v, proof v ∈ M, proof w = u ++ v⟩`
-#. §7: `{[AB.a]}`
-#. §8: `a`
-#: Game.Levels.Strings.L08_Concat
-msgid "The **concatenation** §0 contains every string that splits as a string\n"
-"of §1 followed by a string of §2:\n"
-"\n"
-"§3 means §4.\n"
-"\n"
-"To prove a statement starting with §5, give the witness together with proofs\n"
-"of the rest, bundled with angle brackets. Here the bundle is\n"
-"§6.\n"
-"\n"
-"The language §7 contains exactly one string, §8."
 msgstr ""
 
 #. §0: `parityA`
@@ -3125,6 +3597,30 @@ msgid "§0 has states §1 and §2. Reading §3 swaps them, reading §4\n"
 "changes nothing. It starts in §5 and accepts in §6."
 msgstr ""
 
+#. §0: `w`
+#. §1: `{M.start}`
+#. §2: `{M.start}`
+#. §3: `S`
+#. §4: `generalizing S`
+#. §5: `rw [DFA.evalFrom_cons]`
+#. §6: `step`
+#. §7: `step`
+#: Game.Levels.Subset.L06_Run
+msgid "Third step: put the two together by induction on §0.\n"
+"\n"
+"You only care about starting from §1. But after the first symbol the\n"
+"subset machine is in some *other* set, so an induction hypothesis about\n"
+"§2 alone would be useless. That's why the statement is about **every**\n"
+"starting set §3, and why you need §4.\n"
+"\n"
+"Proving a *stronger* statement can make the induction *easier*: the hypothesis\n"
+"you get is stronger too.\n"
+"\n"
+"Use §5 here rather than §6: §7 would also expand\n"
+"the next set into its definition, and then the induction hypothesis no longer\n"
+"matches."
+msgstr ""
+
 #. §0: `cases x`
 #. §1: `x`
 #. §2: `Parity`
@@ -3132,13 +3628,6 @@ msgstr ""
 #: Game.Doc.Tactics
 msgid "§0 splits into one goal per possible shape of §1: one per state of a\n"
 "finite type like §2, one per symbol of §3, or one per side of an *or*."
-msgstr ""
-
-#. §0: `rw [«{h}»]`
-#. §1: `«{u}»`
-#. §2: `[AB.a]`
-#: Game.Levels.Strings.L03_Rewrite
-msgid "Use §0 to replace §1 by §2."
 msgstr ""
 
 #. §0: `constructor`
@@ -3181,23 +3670,12 @@ msgid "The NFA guessed *where* the §0 starts. A DFA for this language exists to
 "be turned into a DFA."
 msgstr ""
 
-#. §0: `«{h}»`
-#: Game.Levels.Strings.L09_ConcatUnion
-msgid "Now the *or* comes first. Split §0 into its two cases."
-msgstr ""
-
-#: Game.Levels.Strings.L05_Inter
-msgid "When there are several goals, Lean works on the first one, and you can see the\n"
-"others below it."
-msgstr ""
-
 #: Game.Levels.NFA.L11_DFAPath
 msgid "Every DFA is an NFA"
 msgstr ""
 
-#. §0: `intro w hw`
-#: Game.Levels.Strings.L04_Subset
-#: Game.Levels.Strings.L07_Ext
+#. §0: `induction' x with a x ih`
+#: Game.Levels.Basics.L02_Assoc
 msgid "Start with §0."
 msgstr ""
 
@@ -3223,18 +3701,19 @@ msgid "§0 works for any starting state. Use it with §1:\n"
 "§2."
 msgstr ""
 
-#: Game.Levels.Subset.L09_Combined
-msgid "Putting it all together"
+#. §0: `«{w}»`
+#. §1: `exact ⟨«{v}»ᴿ, hv', «{u}»ᴿ, hu', hw⟩`
+#: Game.Levels.Basics.L07_Reverse
+msgid "Now give the split of §0: §1."
 msgstr ""
 
-#. §0: `u = [.a]`
-#. §1: `u`
-#. §2: `[.a]`
-#. §3: `rw [h]`
-#. §4: `h`
-#: Game.Levels.Strings.L03_Rewrite
-msgid "When you know §0, you can replace §1 by §2 anywhere in the goal.\n"
-"The tactic §3 does this: it rewrites the left side of §4 into the right side."
+#. §0: `exact Str.append_assoc «{x}» «{u}» «{v}»`
+#: Game.Levels.Basics.L04_PrefixTrans
+msgid "This is associativity, which you proved: §0."
+msgstr ""
+
+#: Game.Levels.Subset.L09_Combined
+msgid "Putting it all together"
 msgstr ""
 
 #. §0: `DFA.toNFA_start : M.toNFA.start = M.start`
@@ -3250,13 +3729,6 @@ msgstr ""
 msgid "Read the first symbol in all three runs: §0 three times."
 msgstr ""
 
-#. §0: `L`
-#. §1: `M`
-#. §2: `L ∩ M`
-#: Game.Levels.Strings.L05_Inter
-msgid "A string in both §0 and §1 is in §2."
-msgstr ""
-
 #. §0: `unfold DFA.inter`
 #: Game.Levels.Closure.L05_Inter
 msgid "Now see the product inside: §0."
@@ -3264,11 +3736,6 @@ msgstr ""
 
 #: Game
 msgid "Games of Computation"
-msgstr ""
-
-#. §0: `omega`
-#: Game.Levels.DFA.L08_Omega
-msgid "§0 saves you from arithmetic you would otherwise do by hand."
 msgstr ""
 
 #. §0: `NFA.Path.cons : q ∈ M.step p x → M.Path q xs r → M.Path p (x :: xs) r`
@@ -3281,17 +3748,32 @@ msgstr ""
 msgid "The subset machine is in exactly the set of states reachable by a path."
 msgstr ""
 
-#. §0: `Lang AB`
-#. §1: `{u | u.length = 2}`
-#. §2: `w`
-#. §3: `w.length = 2`
-#: Game.Levels.Strings.L02_Membership
-msgid "A **language** is a set of strings. §0 is the type of languages over our\n"
-"alphabet.\n"
+#. §0: `(x ++ y)ᴿ = yᴿ ++ xᴿ`
+#: Game.Levels.Basics.L07_Reverse
+msgid "For a single string, §0. This level shows the same law holds\n"
+"for whole languages."
+msgstr ""
+
+#. §0: `ε`
+#. §1: `left`
+#. §2: `exact ⟨«{y}», rfl⟩`
+#: Game.Levels.Basics.L05_PrefixTotal
+msgid "§0 is a prefix of everything. Choose the left side and give the witness:\n"
+"§1, then §2."
+msgstr ""
+
+#. §0: `parityA`
+#. §1: `aⁿbⁿ`
+#: Game.Levels.NonRegular.L07_Balanced
+msgid "**Game complete!**\n"
 "\n"
-"The most common way to describe a language is by a property. For example\n"
-"§1 is the language of strings of length 2. A string §2 is\n"
-"in that language exactly when §3: membership *is* the property."
+"Along the way you proved:\n"
+"\n"
+"* the basic laws of strings and languages, from the definitions;\n"
+"* exactly which language §0 recognises;\n"
+"* that NFAs recognise the same languages as DFAs, via the subset construction;\n"
+"* that regular languages are closed under complement, intersection and union;\n"
+"* that §1 and the balanced strings are **not** regular."
 msgstr ""
 
 #. §0: `induction' «{v}» with x xs ih`
@@ -3340,6 +3822,14 @@ msgid "If §0 has finitely many states, then §1 does too (§2 of them).\n"
 "**exactly** the regular languages, no more than DFAs."
 msgstr ""
 
+#. §0: `generalizing y z`
+#. §1: `y`
+#. §2: `z`
+#: Game.Levels.Basics.L05_PrefixTotal
+msgid "The key was §0: removing the first symbol changes *all three*\n"
+"strings, so the induction hypothesis had to hold for every §1 and §2."
+msgstr ""
+
 #: Game.Levels.Closure.L05_Inter
 msgid "Both sides now say the same thing, by definition of the accepting set."
 msgstr ""
@@ -3373,8 +3863,22 @@ msgstr ""
 msgid "Regular languages are closed under complement."
 msgstr ""
 
-#: Game.Levels.DFA.L11_Language
+#: Game.Levels.DFA.L12_Language
 msgid "Is the start state accepting? That's true by computation."
+msgstr ""
+
+#. §0: `A ^ m * A ^ n = A ^ (m + n)`
+#. §1: `A∗ * A∗ = A∗`
+#: Game.Levels.Basics.L09_StarStar
+msgid "**World complete.** From the definitions alone:\n"
+"\n"
+"* concatenation of strings is associative;\n"
+"* prefixes of the same string are comparable, and a prefix as long as the string is the string;\n"
+"* languages are equal iff each contains the other;\n"
+"* concatenation distributes over union;\n"
+"* §0 and §1.\n"
+"\n"
+"Next: machines that recognise languages."
 msgstr ""
 
 #. §0: `M₁.prod M₂ acc`
@@ -3397,6 +3901,12 @@ msgstr ""
 msgid "§0 is in the next set exactly when some state of §1 can move to §2."
 msgstr ""
 
+#. §0: `«{u}»`
+#. §1: `rw [«{h}»]`
+#: Game.Levels.Basics.L01_Warmup
+msgid "Replace §0 by the string it stands for: §1."
+msgstr ""
+
 #. §0: `L.IsRegular`
 #. §1: `L`
 #. §2: `∃ (σ : Type) (_ : Finite σ) (M : DFA α σ), M.accepts = L`
@@ -3413,9 +3923,14 @@ msgid "Simplify both with your counting results:\n"
 "§0 and §1."
 msgstr ""
 
-#. §0: `intro w hw`
-#: Game.Levels.Strings.L06_Obtain
-msgid "Start the same way as for a subset: §0."
+#. §0: `rfl`
+#: Game.Levels.Basics.L01_Warmup
+msgid "§0 is short for *reflexivity*: everything is equal to itself."
+msgstr ""
+
+#. §0: `induction' «{w}» with x w ih`
+#: Game.Levels.DFA.L08_DeadState
+msgid "Induction on the string: §0."
 msgstr ""
 
 #. §0: `exact ⟨_, «{hq}», «{hp}»⟩`
@@ -3424,54 +3939,55 @@ msgid "The middle state has no name you can type, but Lean can fill it in:\n"
 "§0."
 msgstr ""
 
-#. §0: `«{w}»`
-#. §1: `a`
-#. §2: `«{q}»`
-#. §3: `induction' «{w}» with x xs ih generalizing «{q}»`
-#: Game.Levels.DFA.L10_Parity
-msgid "Induction on §0. The state changes with every §1, so generalize §2:\n"
-"§3."
+#. §0: `«{h}» : ε ++ «{y}» = ε ++ «{z}»`
+#. §1: `ε ++ «{y}»`
+#. §2: `«{y}»`
+#. §3: `«{h}»`
+#. §4: `«{y}» = «{z}»`
+#. §5: `exact «{h}»`
+#: Game.Levels.Basics.L03_Cancel
+msgid "Here §0, and §1 computes to §2. So §3\n"
+"already says §4: §5."
 msgstr ""
 
-#. §0: `rw [← «{hpath}»]`
-#. §1: `exact «{hp}»`
+#: Game.Levels.Basics.L05_PrefixTotal
+msgid "Comparability of prefixes"
+msgstr ""
+
+#. §0: `intro hw`
+#. §1: `exact «{hAB}» hw`
+#: Game.Levels.Basics.L06_LangEq
 #: Game.Levels.Subset.L04_Nil
 msgid "§0, then §1."
 msgstr ""
 
-#. §0: `«{h}»`
-#. §1: `rw [NFA.path_cons_iff] at «{h}»`
-#: Game.Levels.NFA.L06_DeadEnd
-msgid "Unfold the path in §0: §1."
+#. §0: `«{w}»`
+#. §1: `a`
+#. §2: `«{q}»`
+#. §3: `induction' «{w}» with x xs ih generalizing «{q}»`
+#: Game.Levels.DFA.L11_Parity
+msgid "Induction on §0. The state changes with every §1, so generalize §2:\n"
+"§3."
 msgstr ""
 
-#. §0: `w`
-#. §1: `u ++ v`
-#. §2: `v ∈ M ∪ N`
-#. §3: `v ∈ M`
-#. §4: `v ∈ N`
-#. §5: `L.concat (M ∪ N)`
-#. §6: `L.concat M`
-#. §7: `L.concat N`
-#. §8: `ext`
-#. §9: `constructor`
-#. §10: `intro`
-#. §11: `obtain`
-#. §12: `left`
-#. §13: `right`
-#. §14: `obtain`
-#. §15: `∃`
-#. §16: `obtain ⟨u, hu, v, hv, hw⟩ := h`
-#: Game.Levels.Strings.L09_ConcatUnion
-msgid "**Final level of this world.**\n"
-"\n"
-"Splitting §0 as §1 with §2 means §3 or §4. So the\n"
-"strings of §5 are exactly those of §6 together with\n"
-"those of §7.\n"
-"\n"
-"You have every tool you need: §8, §9, §10, §11, §12,\n"
-"§13, and the angle brackets. Note that §14 can take apart an §15 too:\n"
-"§16."
+#. §0: `A`
+#. §1: `rw [Lang.pow_succ]`
+#. §2: `← Lang.mul_assoc`
+#. §3: `«{ih}»`
+#: Game.Levels.Basics.L08_Powers
+msgid "Peel one §0 off: §1. Then regroup with §2,\n"
+"so that §3 applies."
+msgstr ""
+
+#. §0: `«{p}»`
+#. §1: `«{T}»`
+#. §2: `«{p}» ∈ «{S}» ⊆ «{T}»`
+#. §3: `«{h}» «{hp}»`
+#. §4: `«{p}» ∈ «{T}»`
+#. §5: `exact ⟨«{p}», «{h}» «{hp}», «{hmove}»⟩`
+#: Game.Levels.Subset.L03_Monotone
+msgid "The same §0 works for §1, because §2. §3 is a\n"
+"proof of §4: §5."
 msgstr ""
 
 #: Game.Levels.NonRegular.L01_Indist
@@ -3497,8 +4013,41 @@ msgid "**Final level of this world.** Is the language of strings that contain §
 "For §4, give the definition directly: §5."
 msgstr ""
 
-#: Game.Levels.Strings.L06_Obtain
-msgid "Intersection does not depend on the order."
+#. §0: `parityA`
+#. §1: `if c then x else y`
+#. §2: `by_cases h : c`
+#. §3: `h : c`
+#. §4: `h : ¬ c`
+#. §5: `if_pos h`
+#. §6: `if_neg h`
+#. §7: `if`
+#. §8: `if_pos : c → (if c then x else y) = x`
+#. §9: `if_neg : ¬ c → (if c then x else y) = y`
+#. §10: `omega`
+#. §11: `+`
+#. §12: `-`
+#. §13: `%`
+#. §14: `=`
+#. §15: `≠`
+#. §16: `n % 2 = 0`
+#. §17: `(n + 1) % 2 ≠ 0`
+#: Game.Levels.DFA.L10_IfThenElse
+msgid "The answer to *where does §0 end up* depends on a condition:\n"
+"§1.\n"
+"\n"
+"To reason about it, split on whether the condition holds:\n"
+"§2 gives one goal with §3 and one with §4.\n"
+"Then §5 and §6 rewrite the §7 away:\n"
+"\n"
+"* §8\n"
+"* §9\n"
+"\n"
+"The two conditions here are about remainders. §10 proves goals built from\n"
+"§11, §12, numbers, §13 by a constant, comparisons and §14/§15 over the natural\n"
+"numbers, using your assumptions. Here it shows, for example, that if\n"
+"§16 then §17.\n"
+"\n"
+"This level is the key step for the next one."
 msgstr ""
 
 #. §0: `apply h`
@@ -3519,17 +4068,27 @@ msgstr ""
 msgid "§0 works for any two sets, not just languages: sets of states too."
 msgstr ""
 
+#: Game.Levels.Subset.L03_Monotone
+msgid "A bigger set of states leads to a bigger next set."
+msgstr ""
+
+#. §0: `obtain ⟨s, hs⟩ := «{hx}»`
+#. §1: `obtain ⟨t, ht⟩ := «{hy}»`
+#: Game.Levels.Basics.L05_PrefixTotal
+msgid "Unpack both prefixes: §0 and §1."
+msgstr ""
+
 #: Game.Levels.Closure.L02_ComplAccepts
 msgid "The complement language"
+msgstr ""
+
+#: Game.Levels.Subset.L04_Nil
+msgid "What the set means"
 msgstr ""
 
 #. §0: `cases`
 #: Game.Levels.DFA.L05_FlipFlip
 msgid "§0 works on anything with finitely many shapes: states, symbols, *or*s."
-msgstr ""
-
-#: Game.Levels.Subset.L04_Nil
-msgid "What the set means"
 msgstr ""
 
 #. §0: `σ₁ × σ₂`
@@ -3568,10 +4127,17 @@ msgstr ""
 msgid "level completed! 🎉"
 msgstr ""
 
+#. §0: `«{h}»`
+#. §1: `obtain ⟨_, h'⟩ := «{h}»`
+#: Game.Levels.Basics.L03_Cancel
+msgid "§0 says the first symbols agree *and* the rest agrees. Keep the second\n"
+"part: §1."
+msgstr ""
+
 #. §0: `List.count_cons_self`
 #. §1: `a`
 #. §2: `rw [«{ih}», List.count_cons_self]`
-#: Game.Levels.DFA.L10_Parity
+#: Game.Levels.DFA.L11_Parity
 msgid "Use the induction hypothesis to rewrite the run on the left, and\n"
 "§0 to count the §1 on the right:\n"
 "§2."
@@ -3588,6 +4154,15 @@ msgstr ""
 msgid "Non-regular Languages"
 msgstr ""
 
+#. §0: `decide`
+#. §1: `∉`
+#. §2: `w ∉ L`
+#. §3: `¬ (w ∈ L)`
+#: Game.Levels.DFA.L03_Decide
+msgid "§0 checked both strings by running the machine. §1 means *not in*:\n"
+"§2 is §3."
+msgstr ""
+
 #. §0: `M.evalFrom q w`
 #. §1: `M`
 #. §2: `w`
@@ -3599,10 +4174,6 @@ msgid "§0 is the state §1 is in after reading §2, starting in §3:\n"
 "\n"
 "* §4\n"
 "* §5"
-msgstr ""
-
-#: Game.Levels.Strings.L07_Ext
-msgid "Equal languages"
 msgstr ""
 
 #. §0: `aⁱbⁱ`
@@ -3638,6 +4209,22 @@ msgstr ""
 msgid "Now §0 and you're done."
 msgstr ""
 
+#. §0: `aⁱbʲ`
+#. §1: `count`
+#. §2: `List.count_append : (l₁ ++ l₂).count a = l₁.count a + l₂.count a`
+#. §3: `List.count_replicate_self : (List.replicate n a).count a = n`
+#. §4: `List.count_replicate : (List.replicate n b).count a = if b == a then n else 0`
+#. §5: `b == a`
+#: Game.Levels.NonRegular.L03_CountA
+msgid "To tell the strings §0 apart, count their letters. Three facts about §1:\n"
+"\n"
+"* §2\n"
+"* §3\n"
+"* §4\n"
+"\n"
+"Here §5 asks whether the two symbols are equal, which Lean can compute."
+msgstr ""
+
 #. §0: `«{u}»`
 #. §1: `induction' «{u}» with x xs ih generalizing «{p}»`
 #: Game.Levels.NFA.L09_Glue
@@ -3651,6 +4238,12 @@ msgstr ""
 msgid "§0 takes both new states: §1."
 msgstr ""
 
+#. §0: `intro h f hpath hf`
+#: Game.Levels.NFA.L06_Rejecting
+msgid "Assume the string is rejected, and take any path that ends in an\n"
+"accepting state: §0."
+msgstr ""
+
 #. §0: `a`
 #. §1: `AB`
 #: Game.Doc.Definitions
@@ -3662,36 +4255,16 @@ msgstr ""
 msgid "NFAs recognise regular languages"
 msgstr ""
 
-#: Game.Levels.DFA.L03_Decide
-msgid "Let Lean check"
+#. §0: `«{w}»`
+#. §1: `«{h}»`
+#. §2: `exact «{h}» ⟨«{f}», «{hf}», «{hpath}»⟩`
+#: Game.Levels.NFA.L06_Rejecting
+msgid "That path would make §0 accepted, which contradicts §1:\n"
+"§2."
 msgstr ""
 
 #: Game.Levels.NFA.L07_Wait
 msgid "Waiting"
-msgstr ""
-
-#. §0: `parityA`
-#. §1: `if c then x else y`
-#. §2: `by_cases h : c`
-#. §3: `h : c`
-#. §4: `h : ¬ c`
-#. §5: `if_pos h`
-#. §6: `if_neg h`
-#. §7: `if`
-#. §8: `if_pos : c → (if c then x else y) = x`
-#. §9: `if_neg : ¬ c → (if c then x else y) = y`
-#: Game.Levels.DFA.L09_IfThenElse
-msgid "The answer to *where does §0 end up* depends on a condition:\n"
-"§1.\n"
-"\n"
-"To reason about it, split on whether the condition holds:\n"
-"§2 gives one goal with §3 and one with §4.\n"
-"Then §5 and §6 rewrite the §7 away:\n"
-"\n"
-"* §8\n"
-"* §9\n"
-"\n"
-"This level is the key step for the next one."
 msgstr ""
 
 #. §0: `a`
@@ -3712,6 +4285,14 @@ msgstr ""
 msgid "Same start as last level: pigeonhole on powers of §0."
 msgstr ""
 
+#. §0: `«{a}»`
+#. §1: `«{h}»`
+#. §2: `rw [List.cons_append, List.cons_append, List.cons.injEq] at «{h}»`
+#: Game.Levels.Basics.L03_Cancel
+msgid "Bring §0 to the front on both sides of §1, then compare:\n"
+"§2."
+msgstr ""
+
 #: Game.Levels.NFA.L09_Glue
 msgid "Gluing paths"
 msgstr ""
@@ -3722,13 +4303,6 @@ msgstr ""
 msgid "Which state should the path end in? Only §0 is accepting: §1."
 msgstr ""
 
-#. §0: `ab`
-#. §1: `{a}`
-#. §2: `{b}`
-#: Game.Levels.Strings.L08_Concat
-msgid "§0 is in the concatenation of §1 and §2."
-msgstr ""
-
 #: Game.Levels.NFA.L08_Stay
 msgid "Staying"
 msgstr ""
@@ -3737,6 +4311,12 @@ msgstr ""
 #. §1: `rw [«{hp}»] at «{hpath}»`
 #: Game.Levels.Subset.L07_Accepts
 msgid "§0, §1."
+msgstr ""
+
+#. §0: `⟪aba⟫`
+#. §1: `rfl`
+#: Game.Levels.Basics.L01_Warmup
+msgid "Both sides are now concrete strings that compute to §0. Use §1."
 msgstr ""
 
 #: Game.Levels.DFA.L05_FlipFlip

@@ -3,7 +3,7 @@ import Game.Levels.NFA.L02_Moves
 import Game.Levels.NFA.L03_Accepts
 import Game.Levels.NFA.L04_PathNil
 import Game.Levels.NFA.L05_PathCons
-import Game.Levels.NFA.L06_DeadEnd
+import Game.Levels.NFA.L06_Rejecting
 import Game.Levels.NFA.L07_Wait
 import Game.Levels.NFA.L08_Stay
 import Game.Levels.NFA.L09_Glue

@@ -11,9 +11,8 @@ A path reading `x :: xs` must have come from the `cons` rule: a first allowed
 move to some state `q`, and a path from `q` reading the rest.
 
 You can take apart an assumption `h : M.Path p (x :: xs) r` with
-`obtain _ | ⟨hq, hp⟩ := h`. The pattern has one slot per rule: `_` for `nil`
-(which can't apply, so Lean skips it) and `⟨hq, hp⟩` for the two facts `cons`
-needs.
+`obtain _ | ⟨hq, hp⟩ := h`. The pattern has one slot per rule: `_` for `nil`,
+which can't apply here, and `⟨hq, hp⟩` for the two facts `cons` needs.
 "
 
 /-- `M.Path p (x :: xs) r ↔ ∃ q ∈ M.step p x, M.Path q xs r` -/

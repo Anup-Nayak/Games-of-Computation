@@ -32,8 +32,8 @@ Statement : parityA.evalFrom .even [.a, .b] = .odd := by
 Conclusion "
 You watched the run `even → odd → odd`.
 
-(`rfl` would also have worked here: Lean can compute the whole run at once.
-`step` lets you see each state along the way.)
+`rfl` proves this too, by computing the whole run at once. `step` shows each
+state along the way.
 
 Running a machine on a *concrete* string is computation. Soon you will prove
 things about runs on *every* string, where computing is no longer enough.

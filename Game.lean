@@ -1,4 +1,4 @@
-import Game.Levels.Strings
+import Game.Levels.Basics
 import Game.Levels.DFA
 import Game.Levels.NFA
 import Game.Levels.Closure
@@ -17,7 +17,7 @@ Languages "en"
 CaptionShort "Finite automata, proved"
 CaptionLong "Learn DFAs, NFAs, closure properties and non-regularity by proving them in Lean."
 
-/- Non-regularity only needs DFA results, but it belongs at the end of the story. -/
+-- Non-regular languages come after the closure properties.
 Dependency Closure → NonRegular
 
 MakeGame

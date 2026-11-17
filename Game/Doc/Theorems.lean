@@ -73,3 +73,42 @@ TheoremDoc List.count_replicate as "List.count_replicate" in "Strings"
 
 /-- `congrArg f : x = y → f x = f y` -/
 TheoremDoc congrArg as "congrArg" in "Logic"
+
+/-- `|x ++ y| = |x| + |y|` -/
+TheoremDoc List.length_append as "List.length_append" in "Strings"
+
+/-- `|x| = 0 ↔ x = ε` -/
+TheoremDoc List.length_eq_zero_iff as "List.length_eq_zero_iff" in "Strings"
+
+/-- `x ++ ε = x` -/
+TheoremDoc List.append_nil as "List.append_nil" in "Strings"
+
+/-- `(a :: x = b :: y) = (a = b ∧ x = y)` -/
+TheoremDoc List.cons.injEq as "List.cons.injEq" in "Strings"
+
+/-- `w ∈ A * B ↔ ∃ u ∈ A, ∃ v ∈ B, w = u ++ v` -/
+TheoremDoc Automata.Lang.mem_mul as "Lang.mem_mul" in "Languages"
+
+/-- `A ^ 0 = {ε}` -/
+TheoremDoc Automata.Lang.pow_zero as "Lang.pow_zero" in "Languages"
+
+/-- `A ^ (n + 1) = A ^ n * A` -/
+TheoremDoc Automata.Lang.pow_succ as "Lang.pow_succ" in "Languages"
+
+/-- `A * {ε} = A` -/
+TheoremDoc Automata.Lang.mul_eps as "Lang.mul_eps" in "Languages"
+
+/-- `A * B * C = A * (B * C)` -/
+TheoremDoc Automata.Lang.mul_assoc as "Lang.mul_assoc" in "Languages"
+
+/-- `w ∈ A∗ ↔ ∃ n, w ∈ A ^ n` -/
+TheoremDoc Automata.Lang.mem_star as "Lang.mem_star" in "Languages"
+
+/-- `w ∈ Aᴿ ↔ wᴿ ∈ A` -/
+TheoremDoc Automata.Lang.mem_rev as "Lang.mem_rev" in "Languages"
+
+/-- `(x ++ y)ᴿ = yᴿ ++ xᴿ` -/
+TheoremDoc List.reverse_append as "List.reverse_append" in "Strings"
+
+/-- `xᴿᴿ = x` -/
+TheoremDoc List.reverse_reverse as "List.reverse_reverse" in "Strings"

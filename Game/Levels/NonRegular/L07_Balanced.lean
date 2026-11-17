@@ -37,18 +37,15 @@ Statement : ¬ balanced.IsRegular := by
 Conclusion "
 **Game complete!**
 
-You started with strings and lists. Along the way you have proved:
+Along the way you proved:
 
-* exactly which language a DFA recognises;
+* the basic laws of strings and languages, from the definitions;
+* exactly which language `parityA` recognises;
 * that NFAs recognise the same languages as DFAs, via the subset construction;
 * that regular languages are closed under complement, intersection and union;
 * that `aⁿbⁿ` and the balanced strings are **not** regular.
-
-These are the core theorems of a first course on finite automata, and you proved
-every one of them yourself, checked by Lean.
 "
 
 NewDefinition Automata.balanced
-NewTheorem Set.mem_setOf_eq
 
 end Automata

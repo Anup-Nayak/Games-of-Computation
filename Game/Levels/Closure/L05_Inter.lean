@@ -14,7 +14,7 @@ def DFA.inter (M₁ : DFA α σ₁) (M₂ : DFA α σ₂) :=
   M₁.prod M₂ {s | s.1 ∈ M₁.accept ∧ s.2 ∈ M₂.accept}
 ```
 
-(`s.1` and `s.2` are the two components of the pair `s`.)
+Here `s.1` and `s.2` are the two components of the pair `s`.
 
 `unfold DFA.inter` replaces `M₁.inter M₂` by its definition, so that theorems
 about `prod` apply. You'll also want `DFA.prod_start`:

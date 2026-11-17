@@ -25,7 +25,7 @@ is allowed, and the rest of the path. Whether a move is allowed is a concrete
 fact, so `rfl` proves it.
 "
 
-/-- `[a, b] : s0 → s2` -/
+/-- `containsAB.Path .s0 ⟪ab⟫ .s2` -/
 TheoremDoc Automata.containsAB_ab as "containsAB_ab" in "NFA"
 TheoremTab "NFA"
 

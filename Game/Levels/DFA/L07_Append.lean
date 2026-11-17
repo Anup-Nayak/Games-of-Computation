@@ -55,6 +55,5 @@ variable along the way. For machines, it almost always does: the state changes
 with every symbol.
 "
 
-NewTheorem List.cons_append
 
 end Automata

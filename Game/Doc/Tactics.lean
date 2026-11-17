@@ -147,3 +147,9 @@ theorems about what's inside can apply. For example `unfold DFA.inter` shows
 that `M₁.inter M₂` is a product machine.
 -/
 TacticDoc unfold
+
+/--
+`rcases h with pattern` takes `h` apart by cases, like `obtain pattern := h`.
+On a string, `rcases y with _ | ⟨b, y⟩` splits into `y = ε` and `y = b :: y`.
+-/
+TacticDoc rcases

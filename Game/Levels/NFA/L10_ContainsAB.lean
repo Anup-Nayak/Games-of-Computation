@@ -9,12 +9,12 @@ namespace Automata
 Introduction "
 **Boss level.** `containsAB` accepts every string that contains `ab`.
 
-A path for `u ++ [a, b] ++ v`: wait in `s0` through `u`, read `ab` from `s0` to
+A path for `u ++ ⟪ab⟫ ++ v`: wait in `s0` through `u`, read `ab` from `s0` to
 `s2`, then stay in `s2` through `v`. You have proved each piece:
 `containsAB_wait`, `containsAB_ab`, `containsAB_stay`. Glue them with
 `NFA.path_append`.
 
-(`u ++ [a, b] ++ v` means `(u ++ [a, b]) ++ v`.)
+Here `u ++ ⟪ab⟫ ++ v` means `(u ++ ⟪ab⟫) ++ v`.
 "
 
 TheoremTab "NFA"
@@ -29,7 +29,7 @@ Statement (u v : List AB) : u ++ [.a, .b] ++ v ∈ containsAB.accepts := by
   · Hint "First glue the waiting and the `ab`:
     `have h₁ := NFA.path_append (containsAB_wait {u}) containsAB_ab`."
     have h₁ := NFA.path_append (containsAB_wait u) containsAB_ab
-    Hint "`{h₁}` gets you to `s2` after `{u} ++ [a, b]`. Glue the rest."
+    Hint "`{h₁}` gets you to `s2` after `{u} ++ ⟪ab⟫`. Glue the rest."
     exact NFA.path_append h₁ (containsAB_stay v)
 
 Conclusion "

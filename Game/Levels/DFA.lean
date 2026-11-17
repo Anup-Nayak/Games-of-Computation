@@ -5,10 +5,11 @@ import Game.Levels.DFA.L04_Counterexample
 import Game.Levels.DFA.L05_FlipFlip
 import Game.Levels.DFA.L06_OnlyB
 import Game.Levels.DFA.L07_Append
-import Game.Levels.DFA.L08_Omega
-import Game.Levels.DFA.L09_IfThenElse
-import Game.Levels.DFA.L10_Parity
-import Game.Levels.DFA.L11_Language
+import Game.Levels.DFA.L08_DeadState
+import Game.Levels.DFA.L09_ABCorrect
+import Game.Levels.DFA.L10_IfThenElse
+import Game.Levels.DFA.L11_Parity
+import Game.Levels.DFA.L12_Language
 
 World "DFA"
 Title "Deterministic Automata"
